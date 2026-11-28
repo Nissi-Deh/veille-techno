@@ -1,1 +1,58 @@
-[]
+[
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+  "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+  "t": 1795899692.973752
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Knuth: Moratorium on Error Reports",
+  "link": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+  "t": 1795899692.973752
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Claude Code sabotage: preliminary benchmarking",
+  "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+  "t": 1795899692.973752
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Farewell",
+  "link": "https://github.com/p-e-w/heretic/issues/601",
+  "t": 1795899692.973752
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Audible removes download option for purchased audiobooks",
+  "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+  "t": 1795899692.973752
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Silently degrading the model's capabilities IS sabotage",
+  "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+  "t": 1795899692.973752
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+  "link": "https://cs.stanford.edu/~knuth/moratorium.html",
+  "t": 1795899692.973752
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Cameroun : 30,9 millions de comptes Mobile Money en 2024 - Africa24 TV",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNWRTdlZndFFrWmVqUzFVVHpYaC1Gbzl1c3Z0NElHUVA4UHlJMFFGTzJMOVBTTzQzRWVHaEIyM1J1VWlOVGhUZU5JWGloTzQ2V0F6clgtNFpoMU9xVFZOX1BkcU9ia3lDY2w2OVJKSmRDNWVuOGZWanZJY3lYRlhUMUdKYw?oc=5",
+  "t": 1795899692.973752
+ }
+]
