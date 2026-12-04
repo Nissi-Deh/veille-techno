@@ -460,5 +460,327 @@
   "title": "L’expansion de Starlink en Afrique relance le débat sur la souveraineté numérique - Business AM",
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOVVzN2R5MWFwOFlaalhoc2NKV1Z4M2tDRmdienlRemxjcEVKbDNYVWExTjZJVEx6WS1MQTF6WTJFakhMOHZfTXVibjZsNkoycHFiUXdlR0JnVzE5aVR5RGVMb2hFZEM1NnlGb3V2NEZLenFTc1MtZG5UY1dwMnZZa25TMUpfWXpyQUMtaUI0M3pRZjJWVkxBcG1OVERQVTBncFVnVmU3UVctZw?oc=5",
   "t": 1796292474.180057
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Vulnérabilité dans les produits Atlassian (02 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1652/",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Multiples vulnérabilités dans Citrix XenServer (01 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1651/",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Vulnérabilité dans Samba (01 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1650/",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Multiples vulnérabilités dans OpenOffice (01 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1649/",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Multiples vulnérabilités dans Shibboleth Service Provider (01 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1648/",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Multiples vulnérabilités dans les produits Foxit (01 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1647/",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Multiples vulnérabilités dans GLPI (30 novembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1646/",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Multiples vulnérabilités dans Apache Struts (30 novembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1645/",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Multiples vulnérabilités dans les produits Cisco (30 novembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1644/",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Microsoft: November Windows updates break Autodesk cloud sync",
+  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+  "link": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+  "link": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
+  "link": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+  "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+  "link": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "American Bar Association battles AI-powered cyberattack",
+  "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+  "link": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+  "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+  "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+  "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+  "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+  "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+  "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+  "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "IA",
+  "src": "OpenAI",
+  "title": "Pillsbury is rethinking access to its collective legal knowledge",
+  "link": "https://openai.com/business/customer-stories/pillsbury",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "IA",
+  "src": "OpenAI",
+  "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+  "link": "https://openai.com/business/customer-stories/intuit",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "IA",
+  "src": "OpenAI",
+  "title": "How we measure alignment",
+  "link": "https://openai.com/index/how-we-measure-alignment",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "IA",
+  "src": "Hugging Face",
+  "title": "Evaluating agents entirely on the Hub",
+  "link": "https://huggingface.co/blog/agent-evals-on-the-hub",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "IA",
+  "src": "Hugging Face",
+  "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+  "link": "https://huggingface.co/blog/allenai/molmo3",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "IA",
+  "src": "Hugging Face",
+  "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+  "link": "https://huggingface.co/blog/qwen4",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Cloudflare will be fully post-quantum in 2027",
+  "link": "https://blog.cloudflare.com/project-quantum-leap/",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+  "link": "https://github.com/MiniMax-AI/MiniMax-M4",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "How far behind are open-weight models?",
+  "link": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Laravel for COBOL",
+  "link": "https://github.com/pihedy/laravel-cobol",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Rex is now available to everyone",
+  "link": "https://www.superlogical.com/updates/rex-available-to-everyone",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Prelude 9B open European model",
+  "link": "https://openeurollm.eu/blog/prelude-announcement",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Post-quantum key exchange in Tailscale v1.106",
+  "link": "https://tailscale.com/blog/pqc-key-exchange",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "NixOS 26.11",
+  "link": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "I quit big tech to build with AI",
+  "link": "https://drawsolve.com/blog/building-with-ai",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Qwen4-35B-A3B",
+  "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "IT général",
+  "src": "Ars Technica",
+  "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+  "link": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Snowflake investit plusieurs milliards de dollars dans Azure pour accélérer l'IA agentique",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/snowflake-investit-plusieurs-milliards-de-dollars-dans-azure-pour-accelerer-l-ia-agentique",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Mike Haley (Autodesk) : au-delà des LLM, le défi de l’IA appliquée au monde physique",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/mike-haley-autodesk-l-ia-doit-comprendre-le-monde-physique-pour-avoir-un-veritable-impact",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "NVIDIA : INC Ransom revendique le vol de 650 Go de données",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-inc-ransom-revendique-le-vol-de-650-go-de-donnees",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "70 acteurs européens veulent bâtir une alternative à Google Workspace",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/70-acteurs-europeens-veulent-batir-une-alternative-a-google-workspace",
+  "t": 1796368094.3337336
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "La NSA et huit géants de la tech pressent les entreprises de passer à la cryptographie post-quantique",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-presse-les-organisations-d-accelerer-leur-migration",
+  "t": 1796368094.3337336
  }
 ]
