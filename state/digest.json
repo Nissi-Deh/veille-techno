@@ -1,1 +1,359 @@
-[]
+[
+ {
+  "cat": "Pannes",
+  "src": "Outlook/M365 (Hacker News)",
+  "title": "World Energy Outlook 2026",
+  "link": "https://www.iea.org/reports/world-energy-outlook-2026",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "Pannes",
+  "src": "Outlook/M365 (Hacker News)",
+  "title": "Salesforce Falls on Outlook Below Estimates, Feeding AI Fears",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-02/salesforce-gives-outlook-that-misses-estimates-fueling-malaise",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "Pannes",
+  "src": "Outlook/M365 (Hacker News)",
+  "title": "Show HN: Locally – a local cloud emulator for Azure and Microsoft Entra",
+  "link": "https://locally.build/",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "Pannes",
+  "src": "Outlook/M365 (Hacker News)",
+  "title": "Get notified when an outage happens",
+  "link": "https://pushout.app/@outages",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "Pannes",
+  "src": "Outlook/M365 (Hacker News)",
+  "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+  "link": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Vulnérabilité dans FreeBSD (03 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1665/",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Multiples vulnérabilités dans les produits Shibboleth (03 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1664/",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Multiples vulnérabilités dans Tenable Enclave Security (03 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1663/",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Vulnérabilité dans Splunk Observability Synthetic Monitoring (03 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1662/",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Vulnérabilité dans Mattermost Desktop App (03 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1661/",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Multiples vulnérabilités dans Synology Secure SignIn Service pour DSM (03 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1660/",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Multiples vulnérabilités dans les produits Elastic (02 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1659/",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Multiples vulnérabilités dans Laravel (02 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1658/",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Multiples vulnérabilités dans Mattermost Server (02 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1657/",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Multiples vulnérabilités dans OpenSSL (02 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1656/",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Vulnérabilité dans OpenOffice (02 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1654/",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Multiples vulnérabilités dans Google Chrome (02 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1653/",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+  "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+  "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+  "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Hackers now exploiting critical Veeam flaws patched in August",
+  "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "OpenEMR healthcare software bugs exploited for credential theft",
+  "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+  "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+  "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+  "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+  "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+  "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+  "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+  "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "IA",
+  "src": "Hugging Face",
+  "title": "Ash: a leading Physical AI model built for the edge",
+  "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+  "link": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Keeping HTTPS Connections Safe in Chrome",
+  "link": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Adopt AI 2026 : l'industrialisation de l'IA à l'épreuve des coûts et de la souveraineté",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/adopt-ai-2026-l-industrialisation-de-l-ia-a-l-epreuve-des-couts-et-de-la-souverainete",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Nvidia : Jensen Huang sous pression du Sénat américain sur les transferts de puces IA vers la Chine",
+  "link": "https://www.lemondeinformatique.fr/poste-travail/nvidia-jensen-huang-sous-pression-du-senat-americain-sur-les-transferts-de-puces-ia-vers-la-chine",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Les craintes d'une IA capable de casser le chiffrement secouent les marchés financiers",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-craintes-d-une-ia-capable-de-casser-le-chiffrement-secouent-les-marches-financiers",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Tesla se tourne vers Intel pour sécuriser sa production de puces IA",
+  "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/tesla-se-tourne-vers-intel-pour-securiser-sa-production-de-puces-ia",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Bouygues Telecom et Ericsson dopent les débits 5G grâce à l'IA",
+  "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/bouygues-telecom-et-ericsson-dopent-les-debits-5g-grace-a-l-ia",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Adopt AI : IBM et S3NS renforcent leur partenariat autour du cloud de confiance",
+  "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/adopt-ai-ibm-et-s3ns-renforcent-leur-partenariat-autour-du-cloud-de-confiance",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Un agent autonome a tenté de pirater Perplexity pour dérober des identifiants cloud",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/un-agent-autonome-a-tente-de-pirater-perplexity-pour-derober-des-identifiants-cloud",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "IA agentique : Salesforce veut garder la main sur les processus métiers",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/ia-agentique-salesforce-veut-garder-la-main-sur-les-processus-metiers",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "AstraZeneca : des pirates revendiquent le vol de données de plus de 751 000 patients",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/astrazeneca-des-pirates-revendiquent-le-vol-de-donnees-de-plus-de-751-000-patients",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "NIS 2 : la Bretagne mobilise ses experts cyber pour accompagner 1 700 établissements",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-la-bretagne-mobilise-ses-experts-cyber-pour-accompagner-1-700-etablissements",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "HPE Hybrid Cloud dépasse son budget trimestriel d'IA en seulement un mois",
+  "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/hpe-hybrid-cloud-depasse-son-budget-trimestriel-d-ia-en-seulement-un-mois",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Julien Kopp (Deloitte) : « L’ère du tokenmaxxing, c’est fini »",
+  "link": "https://www.lemondeinformatique.fr/it-direction/julien-kopp-deloitte-l-ere-du-tokenmaxxing-c-est-fini",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "ANTIC / cybersécurité CM",
+  "title": "Dance Drama: Reliving China’s Ancient Silk Road Love Adventures - Cameroon-Tribune",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTWNUeWpBVnV6NlBXS2l2eWFwdEdzMGdwWFk5MVFaUm5kUzJsN01pTHlZeC1pTUdLM3ZadW1NTERFSFlsR1FocUczYnlMZ2g2bGVITVhGUlUzMDlVd0dqU1dYTzZudG42am9IMDYxRkVDSHdSZEZ5RDRQaE5XTkpuUmZpTFFIeXVnWDJsNFFzRkFEdXl3OGwtWk1mTlBabVprUkIzTHB2dVlTTEZrOElpdGVQUDM2NjhKaDJtNmR5Qm5ld3E1Tm51UVlXckg?oc=5",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "RD Congo : « CNSSAP + », le guichet numérique destiné aux assurés lancé - Digital Business Africa",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNzNIRjNHSWxoMW1QLUY4d1Z3YmU2WlR1ZzNRaDRYeEN2NnJNaC1fUUpnaGhYcTdVZDEzVDExTlV3ZjhuZlRENFhZUzFJakZ0dXFmYUtFQXIzQkgzbGxFdVNNSTFKVEt4c0RsNnRFc3J3LUZqTVFJVWsyY0d3TFBpMFlBdUdfYTNLVlE2QnZ1ZUdLSkI0TnA2bDlJZnpkdkE?oc=5",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Le Sénégal renforce sa transformation numérique grâce à une entente entre l’État et Sonatel. - AGENCE ECOFIN",
+  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTDAyRW9Ta19rcXB2am1lQUlOSGJsaFVObVEwOWFPa2llelBsYm5vSi02Ukt4VGNIaUhMdy1hd0pwdEl1R3p5TkFZUEhuNHNramdPTEs2Mnp6R2VOTnV4REg4ZUtseHEwbWxTaElCLUtwanRWc2xsQ0pWNzE1V0pXWFVlZExKZHRtdjNtckszWXgxLXlDR3d6VExGOFRZQVVDWEN6NERmRjR4Sk0yMVVSVWdzb1BQNkd2Sm5qbkM0WURFT1VGTGFNRjZ1MmRyWEs3RC1XZWdvVzJrMklIRDY3OVdYWWJ0ckly?oc=5",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Cameroun : A. O. M. Mvondo Akame, dirigeant avant-gardiste de la blockchain et des actifs numériques - Digital Business Africa",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPS29ma204UldmX0ZWVFV3SmFuRGxOU3k3dTdZVEdJSVpmNlFNMGNCbGZtQnZGRDNmUGNnUlF6QTBENTRTaXVPVVYtSzJnVjlUTHUwWkQzYUhHQUdkcW9fcXFNUVhtYnNJcVBVYll0bERKdlZxZ3FaVEhheDAwQlBLSUUtQk9yaDVSaGtKWlVxYU1wVk55MXZlaHlJMWdyWDhWdDkxenJzdnFGU2dxRng1NEVlSGIwZE1XV1Nvbm1GRzJvUzNWTksycWFn?oc=5",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "OAPI : le Tchadien Michel Boukar, ancien ministre de l’Économie numérique, désigné directeur général - Digital Business Africa",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcXA1NFJ5SXYxS2pwdUtxXzVlQnR1WVlCVmZ0b2VTM18tc0liODRQQi1ZeTdEY3BvX2lJeG1LdU4tdmM0eWJ0NHNCU3p5MnRwMjlwcFVEb3JSSFdtQlNwbHhwU0hmNzZLcmFyeVh5aHk2RzQyQUwyUm42VkZYRE9mMUZ3aGNOTVNwX3RYT2gzSQ?oc=5",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Mobile money au Cameroun : Yaoundé branche les douanes sur les fintech - Africtelegraph",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQUtYNWVXM0pXNW4wcVp4NmZGZmJaaWhJRzJibXBmWC10Uk5pYVV4YlNSbjR4elYwMndlNjI0MS15N3lwT0gteUFjMkM4ejhrYVNrTEhtVTc5d2x1bG9tU1hNNVFaWEV5SElQRDk3aFJFNzlEUHYtUmR1aC10VDFxV0RBZE9BMkNvSThYLVJpQjZkcklzd0g5M0JLWDc2cmZWR2ZV?oc=5",
+  "t": 1796399581.8853226
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "En Afrique, l'IA vocale ouvre de nouvelles voies pour apprendre sans Internet - AGENCE ECOFIN",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQc0dWdFhyZWdxTWxXVDcwZS1CTWpwdjFjaVl6NTEtN3pjQ0gxQ0dNSEJaUjFmaWlvU1d3NzVtaDlTR2tzVUtucFZjdHJPMG16WFBlamNhNXJ6b2kyay1Cb2c0UlVvWUFDem52a2Z4YjhlWHREYTBZUVBiQV9MU0g2ak92dHJyeF9Dc1B2MDd1NlNfSldIV00zbFhkM2JrWFowbW1wTEpGMktWNHpsZG9FVExTNWhkQnF3Z2k5UW5JNFhlcmwtUHZIVlZhbVBLS1VBOHBj?oc=5",
+  "t": 1796399581.8853226
+ }
+]
