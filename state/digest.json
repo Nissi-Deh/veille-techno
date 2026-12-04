@@ -355,5 +355,194 @@
   "title": "En Afrique, l'IA vocale ouvre de nouvelles voies pour apprendre sans Internet - AGENCE ECOFIN",
   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQc0dWdFhyZWdxTWxXVDcwZS1CTWpwdjFjaVl6NTEtN3pjQ0gxQ0dNSEJaUjFmaWlvU1d3NzVtaDlTR2tzVUtucFZjdHJPMG16WFBlamNhNXJ6b2kyay1Cb2c0UlVvWUFDem52a2Z4YjhlWHREYTBZUVBiQV9MU0g2ak92dHJyeF9Dc1B2MDd1NlNfSldIV00zbFhkM2JrWFowbW1wTEpGMktWNHpsZG9FVExTNWhkQnF3Z2k5UW5JNFhlcmwtUHZIVlZhbVBLS1VBOHBj?oc=5",
   "t": 1796399581.8853226
+ },
+ {
+  "cat": "Pannes",
+  "src": "Cloudflare Status",
+  "title": "SIN (Singapore) on 2026-12-14",
+  "link": "https://www.cloudflarestatus.com/incidents/rjv72moeuff7",
+  "t": 1796424606.5094295
+ },
+ {
+  "cat": "Pannes",
+  "src": "Cloudflare Status",
+  "title": "ATL (Atlanta) on 2026-12-15",
+  "link": "https://www.cloudflarestatus.com/incidents/8zdlc71qitxl",
+  "t": 1796424606.5094295
+ },
+ {
+  "cat": "Pannes",
+  "src": "Cloudflare Status",
+  "title": "IAD (Ashburn) on 2026-12-15",
+  "link": "https://www.cloudflarestatus.com/incidents/b96wa9kb4raf",
+  "t": 1796424606.5094295
+ },
+ {
+  "cat": "Pannes",
+  "src": "Cloudflare Status",
+  "title": "ORD (Chicago) on 2026-12-15",
+  "link": "https://www.cloudflarestatus.com/incidents/bbelc1n1mcmx",
+  "t": 1796424606.5094295
+ },
+ {
+  "cat": "Pannes",
+  "src": "Cloudflare Status",
+  "title": "SIN (Singapore) on 2026-12-15",
+  "link": "https://www.cloudflarestatus.com/incidents/elbu1pzs9u7k",
+  "t": 1796424606.5094295
+ },
+ {
+  "cat": "Pannes",
+  "src": "Cloudflare Status",
+  "title": "EWR (Newark) on 2026-12-16",
+  "link": "https://www.cloudflarestatus.com/incidents/ej0ky8brxf74",
+  "t": 1796424606.5094295
+ },
+ {
+  "cat": "Pannes",
+  "src": "Cloudflare Status",
+  "title": "IAD (Ashburn) on 2026-12-16",
+  "link": "https://www.cloudflarestatus.com/incidents/3ruyflp8cf1a",
+  "t": 1796424606.5094295
+ },
+ {
+  "cat": "Pannes",
+  "src": "Cloudflare Status",
+  "title": "ORD (Chicago) on 2026-12-16",
+  "link": "https://www.cloudflarestatus.com/incidents/0iq4c4h1u76b",
+  "t": 1796424606.5094295
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CISA KEV",
+  "title": "CVE-2026-80326 : Ping Identity PingIDM, Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
+  "t": 1796424606.5094295
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CISA KEV",
+  "title": "CVE-2026-80325 : Ping Identity PingIDM, Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
+  "t": 1796424606.5094295
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CISA KEV",
+  "title": "CVE-2026-139934 : Microsoft Azure API Management (APIM), Microsoft Azure API Management Incorrect Authorization Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+  "t": 1796424606.5094295
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+  "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+  "t": 1796424606.5094295
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+  "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+  "t": 1796424606.5094295
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "G.SKILL website hacked to distribute malware in software downloads",
+  "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+  "t": 1796424606.5094295
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+  "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+  "t": 1796424606.5094295
+ },
+ {
+  "cat": "IA",
+  "src": "OpenAI",
+  "title": "Expanding AI access for California’s public servants",
+  "link": "https://openai.com/index/expanding-ai-access-california-government",
+  "t": 1796424606.5094295
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Intellectual Debt After Generative AI",
+  "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+  "t": 1796424606.5094295
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "How I almost found the eMudhra d=4 Private Key",
+  "link": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+  "t": 1796424606.5094295
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+  "link": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+  "t": 1796424606.5094295
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+  "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+  "t": 1796424606.5094295
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+  "link": "https://cleanyour.tv",
+  "t": 1796424606.5094295
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+  "link": "https://an.dywa.ng/ecc.html",
+  "t": 1796424606.5094295
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "La NSA et les géants de la tech alertent sur l'avenir du chiffrement Internet",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/la-nsa-et-les-geants-de-la-tech-alertent-sur-l-avenir-du-chiffrement-internet",
+  "t": 1796424606.5094295
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Google accélère les échanges vocaux avec Gemini 4 Live et Live Translate",
+  "link": "https://www.lemondeinformatique.fr/poste-travail/google-accelere-les-echanges-vocaux-avec-gemini-4-live-et-live-translate",
+  "t": 1796424606.5094295
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Cyberattaques en série, les systèmes IT sous pression",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-les-systemes-it-sous-pression",
+  "t": 1796424606.5094295
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "IA et cryptographie : l’ANSII appelle à accélérer la transition post-quantique",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-et-cryptographie-l-anssi-maintient-le-cap-sur-2030",
+  "t": 1796424606.5094295
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Le Zimbabwe choisit une approche multifactorielle pour réduire le coût de l'Internet - AGENCE ECOFIN",
+  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQV3hwOE5LT1gtYU04M2x6aGh0U19BWGpNYXdaeDVWdGRVcm9kZHh1VGczWXNRMDRXRnlHT0tRNmQzSGNjVHp2UTYwa04ySjhiY1JabWZWYUthOWlGMU1wejJ1OUYtaklsYVJkQUhRMHl6SlJvZHlzMlVBNjY4bWVqSHFibmNuRndXVVA4YnplMUFleGsxWUlSVGZWb19WZGdKNzlUOWN2U29DZHZwQzd4Z0QwaGg2ZGt2SmdaSHFNOThTOTdGaDR3aFdsMXdPNlFPcWJhNHRSdGRSejVBLXc?oc=5",
+  "t": 1796424606.5094295
  }
 ]
