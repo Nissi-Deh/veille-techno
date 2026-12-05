@@ -1,1 +1,79 @@
-[]
+[
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+  "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+  "t": 1796504232.4431398
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "GL.iNet admits using reverse shells on routers during breach response",
+  "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+  "t": 1796504232.4431398
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+  "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+  "t": 1796504232.4431398
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+  "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+  "t": 1796504232.4431398
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+  "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+  "t": 1796504232.4431398
+ },
+ {
+  "cat": "IA",
+  "src": "OpenAI",
+  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "t": 1796504232.4431398
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "FreeHand",
+  "link": "https://microsoft.github.io/FreeHand/",
+  "t": 1796504232.4431398
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "California to require businesses to provide customers with human support",
+  "link": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+  "t": 1796504232.4431398
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Your Attention Costs $100k",
+  "link": "https://tornikeo.com/your-attention-costs-100k/",
+  "t": 1796504232.4431398
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+  "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+  "t": 1796504232.4431398
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+  "t": 1796504232.4431398
+ }
+]
