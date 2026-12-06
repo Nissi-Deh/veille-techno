@@ -1,1 +1,58 @@
-[]
+[
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+  "link": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
+  "t": 1796582654.0143623
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "The need for at least a third mobile OS option",
+  "link": "https://blog.ovalerio.net/archives/3359",
+  "t": 1796582654.0143623
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+  "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
+  "t": 1796582654.0143623
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+  "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+  "t": 1796582654.0143623
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Local models are good enough now",
+  "link": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+  "t": 1796582654.0143623
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "LLM UI Smells and How to Avoid Them",
+  "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+  "t": 1796582654.0143623
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+  "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
+  "t": 1796582654.0143623
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Le Mozambique engage 35 M USD pour sa 5G provinciale d’ici 2030 - Africtelegraph",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaFFxOG83WkdmTm4wUUNuUUFtbU5kMHNXNHVXZ3oxSDlyMVZGMDVncVBKZUhCajRzdDdzYnRuX21jZDY5WU85WFVFZXU1S0xBRjhHelpzSGtYNlJnUEZjRmFsclFCc2N5M0VXTVpDWS1fYW1PRzVOajFrc2lsMjYzZFg2cGVZTnNKVTdTYS1BWlBJYWFYLUJnX1BMMA?oc=5",
+  "t": 1796582654.0143623
+ }
+]
