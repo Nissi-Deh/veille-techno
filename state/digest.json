@@ -1,1 +1,247 @@
-[]
+[
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Multiples vulnérabilités dans Shibboleth Identity Provider (04 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1669/",
+  "t": 1796682755.694722
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Multiples vulnérabilités dans Redmine (03 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1667/",
+  "t": 1796682755.694722
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Vulnérabilité dans les produits HPE Aruba Networking (03 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1666/",
+  "t": 1796682755.694722
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+  "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+  "t": 1796682755.694722
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "TeamViewer urges customers to patch max severity RCE chain",
+  "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+  "t": 1796682755.694722
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "DoorDash hack allegedly exposed 274 million email addresses",
+  "link": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+  "t": 1796682755.694722
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+  "link": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+  "t": 1796682755.694722
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "HashiCorp GitHub breach exposes keys used to publish software",
+  "link": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+  "t": 1796682755.694722
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "LG Energy Solution cyberattack disrupts global production",
+  "link": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+  "t": 1796682755.694722
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+  "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+  "t": 1796682755.694722
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+  "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+  "t": 1796682755.694722
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+  "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+  "t": 1796682755.694722
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+  "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+  "t": 1796682755.694722
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+  "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+  "t": 1796682755.694722
+ },
+ {
+  "cat": "IA",
+  "src": "Hugging Face",
+  "title": "Harness Adapters for All, Now!",
+  "link": "https://huggingface.co/blog/harness-adapters-for-all",
+  "t": 1796682755.694722
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "So all software is free as in money now?",
+  "link": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+  "t": 1796682755.694722
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+  "link": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+  "t": 1796682755.694722
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Materia-UI: A Final Fantasy VII UI component library",
+  "link": "https://www.materia-ui.com/",
+  "t": 1796682755.694722
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "They are vibecoding in the field",
+  "link": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+  "t": 1796682755.694722
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Thank You HN: Six Years of Mathematics",
+  "link": "https://news.ycombinator.com/item?id=50798828",
+  "t": 1796682755.694722
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Microsoft Exchange : une faille zero-day critique activement exploitée",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-exchange-une-faille-zero-day-critique-activement-exploitee",
+  "t": 1796682755.694722
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Souveraineté numérique : comment accélérer l'IA sans perdre le contrôle ?",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/souverainete-numerique-comment-accelerer-l-ia-sans-perdre-le-controle",
+  "t": 1796682755.694722
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Alphabrand veut accélérer l'IA dans le marketing",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/alphabrand-veut-accelerer-l-ia-dans-le-marketing",
+  "t": 1796682755.694722
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Les cyberattaques paralysent les usines et perturbent les opérations financières en Asie",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-cyberattaques-paralysent-les-usines-et-perturbent-les-operations-financieres-en-asie",
+  "t": 1796682755.694722
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Tesla et SpaceX abandonnent leur projet de fusion faute d'accord financier",
+  "link": "https://www.lemondeinformatique.fr/it-direction/tesla-et-spacex-abandonnent-leur-projet-de-fusion-faute-d-accord-financier",
+  "t": 1796682755.694722
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "L'UE prépare de nouvelles restrictions contre ses dépendances technologiques",
+  "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/l-ue-prepare-de-nouvelles-restrictions-contre-ses-dependances-technologiques",
+  "t": 1796682755.694722
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Sam Altman appelle les laboratoires d'IA à encadrer la course à la superintelligence",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/sam-altman-appelle-les-laboratoires-d-ia-a-encadrer-la-course-a-la-superintelligence",
+  "t": 1796682755.694722
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Accenture licencie son patron des Amériques pour une relation non déclarée",
+  "link": "https://www.lemondeinformatique.fr/it-direction/accenture-licencie-son-patron-des-ameriques-pour-une-relation-non-declaree",
+  "t": 1796682755.694722
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Arlequin AI mise sur les GPU B300 de Scaleway pour entraîner ses modèles d'IA",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/arlequin-ai-mise-sur-les-gpu-b300-de-scaleway-pour-entrainer-ses-modeles-d-ia",
+  "t": 1796682755.694722
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "ANTIC / cybersécurité CM",
+  "title": "Fraudes Mobile Money : Pierre-François Kamanou propose une identité téléphonique unique pour les entreprises de la CEMAC - Digital Business Africa",
+  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbTBMcnFTcjY2ZExuRDl1clQ5OVI3X1U1dElrdjFUWVRhdmN4VGJWSzRWWE04a2RiblhzU0cyMjJuaUxqeEh2NVRpVkdlZ0FxMk5uTHg0d1BRajBQRjVqZEk2cE5TX0tNckdBalZTdTVzb1NtRzk3V0FZYzFrbTJMd2lSRmtMd0FNdk5vaGZpdnhDbHBISlh1Zk1aVGxaM1pSamI5NFl2ZWRrcmltelNUUC1hNV91NmY3YkVIeTgtWEU5VnBCdlNiUlNyNkFHTUpyNEhUM3pBVHo1WHVlMl9HRUp1ODctOU93d2c?oc=5",
+  "t": 1796682755.694722
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "ANTIC / cybersécurité CM",
+  "title": "Maroc : Plusieurs Africains suivent une formation en cybersécurité - Digital Business Africa",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUklLVG92WlpYZEZKcXMycEFqYnlldGFjRmM2T2txWTBGcnZRN3Y3REdEZExKRFktMVRzdGt6TjRkeV8xVUVITzJFZXI3SzliVkhQcGdmakdtR2hpRXZYc2k4NElZUXlubmdWeXlWQkxJd0kyS2dyQ094RjJEZXFDbk50SWRNTWprdWRmbmM5RGhaMEY0VjFWRkZfdV83dFVOMXc?oc=5",
+  "t": 1796682755.694722
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "ANTIC / cybersécurité CM",
+  "title": "Centrafrique : une stratégie nationale pour renforcer la cybersécurité à l’horizon 2031 - We are Tech",
+  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNDlsU2FJa2Y3Ulg4Mk0wNmJ4Uk9tTnFoczByZTBsMWN1a0gyRWNFanFuX2VQVFVxLUdIamdvZWFUdTVZOE1WcHRRNmFaSUtZbGNyUUI1WEs2U1NfaUVCNGU0dGYxRldpQ0s5MnhETGVMOGo2MDBwYXJnY1dpNEdtSkRrbC1xNnhHTUVadTJsT1BRdlVBSDc5UkxNOVdrY1dvMm0zQUttSGlvTmZEMW5aRjVHRDZlUFZUR05QT19iMGtpVlZvOFpHTFV3YjVaRGFCSDEySC1TeFFRUUZ5ODd0ZFJDSC0?oc=5",
+  "t": 1796682755.694722
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Maroc : Plusieurs Africains suivent une formation en cybersécurité - Digital Business Africa",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUklLVG92WlpYZEZKcXMycEFqYnlldGFjRmM2T2txWTBGcnZRN3Y3REdEZExKRFktMVRzdGt6TjRkeV8xVUVITzJFZXI3SzliVkhQcGdmakdtR2hpRXZYc2k4NElZUXlubmdWeXlWQkxJd0kyS2dyQ094RjJEZXFDbk50SWRNTWprdWRmbmM5RGhaMEY0VjFWRkZfdV83dFVOMXc?oc=5",
+  "t": 1796682755.694722
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Fraudes Mobile Money : Pierre-François Kamanou propose une identité téléphonique unique pour les entreprises de la CEMAC - Digital Business Africa",
+  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbTBMcnFTcjY2ZExuRDl1clQ5OVI3X1U1dElrdjFUWVRhdmN4VGJWSzRWWE04a2RiblhzU0cyMjJuaUxqeEh2NVRpVkdlZ0FxMk5uTHg0d1BRajBQRjVqZEk2cE5TX0tNckdBalZTdTVzb1NtRzk3V0FZYzFrbTJMd2lSRmtMd0FNdk5vaGZpdnhDbHBISlh1Zk1aVGxaM1pSamI5NFl2ZWRrcmltelNUUC1hNV91NmY3YkVIeTgtWEU5VnBCdlNiUlNyNkFHTUpyNEhUM3pBVHo1WHVlMl9HRUp1ODctOU93d2c?oc=5",
+  "t": 1796682755.694722
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Qualité de service télécoms : le Tchad s'intéresse au dispositif mauritanien - AGENCE ECOFIN",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSGVlZXFLX3ZNVklPTUVRSjZYTl9DR3k3OHRXYjZ4Q3ZtaUVKQWMxWFhYVkVIMWI5Z3BzNy1RekQwRXhBaVM0T3RBWVBXSy1FX1Roa3h6SU95NDFSelNjRnF6VVZQZzIzT19rQU52R3FKTmctMkpzOUtBZDJ2VG5FUllvV3NFVXZWVExkRFRfNWcxUFlLdzlNTU9aVFFYdi0xcWlqUlQyNVFJTDdmMGxkWTRFRmViWUdoMktyX2tDOGdnNVBfbmtHOFFsc0tjby1P?oc=5",
+  "t": 1796682755.694722
+ }
+]
