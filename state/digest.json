@@ -1,1 +1,268 @@
-[]
+[
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (04 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1676/",
+  "t": 1796759407.8715305
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Multiples vulnérabilités dans Synacor Zimbra Collaboration (04 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1675/",
+  "t": 1796759407.8715305
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Multiples vulnérabilités dans Synology DSM (04 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1673/",
+  "t": 1796759407.8715305
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Multiples vulnérabilités dans SPIP (04 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1672/",
+  "t": 1796759407.8715305
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Multiples vulnérabilités dans Xen (04 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1671/",
+  "t": 1796759407.8715305
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Vulnérabilité dans MongoDB PHP Driver (04 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1670/",
+  "t": 1796759407.8715305
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Woolworths shuts down website, online shopping after new breach",
+  "link": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+  "t": 1796759407.8715305
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
+  "link": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
+  "t": 1796759407.8715305
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "New macOS malware hides remote access behind virtual display",
+  "link": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+  "t": 1796759407.8715305
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+  "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+  "t": 1796759407.8715305
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+  "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+  "t": 1796759407.8715305
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+  "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+  "t": 1796759407.8715305
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+  "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+  "t": 1796759407.8715305
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+  "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+  "t": 1796759407.8715305
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+  "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+  "t": 1796759407.8715305
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+  "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+  "t": 1796759407.8715305
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+  "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+  "t": 1796759407.8715305
+ },
+ {
+  "cat": "IA",
+  "src": "OpenAI",
+  "title": "Millennium expands access to OpenAI models and expertise",
+  "link": "https://openai.com/index/millennium-expands-openai-access",
+  "t": 1796759407.8715305
+ },
+ {
+  "cat": "IA",
+  "src": "OpenAI",
+  "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+  "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+  "t": 1796759407.8715305
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+  "link": "https://twitter.com/__alpoge__/status/2130080183470411888",
+  "t": 1796759407.8715305
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Ten years ago I asked HN for help",
+  "link": "https://news.ycombinator.com/item?id=50805617",
+  "t": 1796759407.8715305
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Security Update Regarding HashiCorp CI Systems",
+  "link": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+  "t": 1796759407.8715305
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Ask HN: I'm Burned Out",
+  "link": "https://news.ycombinator.com/item?id=50808749",
+  "t": 1796759407.8715305
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+  "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+  "t": 1796759407.8715305
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Nano Banana 3",
+  "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+  "t": 1796759407.8715305
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+  "link": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
+  "t": 1796759407.8715305
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Adopt AI : selon IBM, la souveraineté passe par la maîtrise des risques, des opérations et des dépendances",
+  "link": "https://www.lemondeinformatique.fr/it-direction/adopt-ai-selon-ibm-la-souverainete-passe-par-la-maitrise-des-risques-des-operations-et-des-dependances",
+  "t": 1796759407.8715305
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Cybersécurité : 130 M€ fléchés vers l’IA défensive dans le plan de 200 millions de l’État",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-130-m-fleches-vers-l-ia-defensive-dans-le-plan-de-200-millions-de-l-etat",
+  "t": 1796759407.8715305
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Cybersécurité : Okta alerte sur la prolifération des agents IA en entreprise",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-okta-alerte-sur-la-proliferation-des-agents-ia-en-entreprise",
+  "t": 1796759407.8715305
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Scality renforce son partenariat avec Core42 dans le cloud souverain aux Émirats",
+  "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/scality-renforce-son-partenariat-avec-core42-dans-le-cloud-souverain-aux-emirats",
+  "t": 1796759407.8715305
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Amazon dévoile FAR-1, un modèle multimodal dédié à la robotique",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/amazon-devoile-far-1-un-modele-multimodal-dedie-a-la-robotique",
+  "t": 1796759407.8715305
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Numeum : le numérique français repart, mais les marges restent sous pression",
+  "link": "https://www.lemondeinformatique.fr/it-direction/numeum-le-numerique-francais-repart-mais-les-marges-restent-sous-pression",
+  "t": 1796759407.8715305
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Emploi : l’IA va transformer le marché du travail, 89 millions de postes supplémentaires attendus d’ici 2032",
+  "link": "https://www.lemondeinformatique.fr/poste-travail/emploi-l-ia-va-transformer-le-marche-du-travail-89-millions-de-postes-supplementaires-attendus-d-ici-2032",
+  "t": 1796759407.8715305
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Anthropic et OpenAI : le New York Times révèle des faiblesses mathématiques dans la cryptographie ECC",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-le-new-york-times-revele-des-faiblesses-mathematiques-dans-la-cryptographie-ecc",
+  "t": 1796759407.8715305
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Data centers orbitaux : Alatyr teste son robot assembleur BYLD",
+  "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/data-centers-orbitaux-alatyr-teste-son-robot-assembleur-byld",
+  "t": 1796759407.8715305
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "ANTIC / cybersécurité CM",
+  "title": "Australia Post: Une cyberattaque a exposé les données de 5 millions de clients - SCIENCES ET TECHNOLOGIES - - Journal Chrétien",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNjVVbUpPTkpOMXdQRS1SVkpVcFpHa1lQSU05X29BMUNGbXpDWV83a29qM0I2MlZmVTIycjkwUE0xMmQ4cE5UMEtxV09GbGhCQ1htLVNCSGNab2hWaEtKMGdHQUQ2R3N2X3ZKMWdtZmFiSDJ5V09lck5iSXJ6c0htbnd0TE50SE5NbWc?oc=5",
+  "t": 1796759407.8715305
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Women Power RDC forme les femmes à la création de contenu web - Digital Business Africa",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdzBQS3BYWVhpd01OVmtlOTczakhBeVdldk15bUh5VjRydm1YaEtxX1pZcmk4dENHOUV3S0w3bDlFWGJLanNGdzBXR2x1ZkJhdTdmb0NWc3V5SlVHRGNaSmhJNFFwNWgtSldmakRvTUYyZl83aC1EeWpldzVoRHFvelF3ZTdXZXBOT3JZUFJ4V0hjdW5oX2ZkdnlyUGxYdw?oc=5",
+  "t": 1796759407.8715305
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Télécoms : Sonatel cible le marché gambien à travers l'opérateur local Comium - AGENCE ECOFIN",
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQN0Z0ZFlIWUJ2cE5OcXFsUlFlUHBFMmNWNWQ0RDNiRC1UVEFGbHF5SlAtWHdDQS1JemhBRWRhZEo1Z1JBNE84VDc5blpvbUNZR0RzQURaRFYxbmdmV2hqZjBSLWJiODRNSVRpdUJPcU5XT1k0WExQUzNVaTVEU1ZkUGNPLTQyTTFOV2NZZG9qS0lqYXpHcWt1N3pOQ2Utc09Yb0JpUWRteF9mVF9PVVpWVmR1NHdjWVptQV9QRVNqRnpSUzVEMElZZ21qTUZJMUtDcmc?oc=5",
+  "t": 1796759407.8715305
+ }
+]
