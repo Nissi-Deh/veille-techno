@@ -1,1 +1,107 @@
-[]
+[
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "FL Studio tells users 'please update' to fix code execution flaw",
+  "link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+  "t": 1797061906.7903457
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Unpatched critical orjson Python library flaws allow code execution",
+  "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+  "t": 1797061906.7903457
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Czech government shuts down IT systems to contain cyberattack",
+  "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+  "t": 1797061906.7903457
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+  "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+  "t": 1797061906.7903457
+ },
+ {
+  "cat": "IA",
+  "src": "OpenAI",
+  "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+  "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+  "t": 1797061906.7903457
+ },
+ {
+  "cat": "IA",
+  "src": "OpenAI",
+  "title": "Introducing GPT‑6.3 Astra",
+  "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "t": 1797061906.7903457
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "A Statement from Cryptography Researchers",
+  "link": "https://cryptography-letter.ai",
+  "t": 1797061906.7903457
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+  "link": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+  "t": 1797061906.7903457
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Jank is being renamed to ClojureNative",
+  "link": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+  "t": 1797061906.7903457
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "GPT-6.3 Astra",
+  "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
+  "t": 1797061906.7903457
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+  "link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+  "t": 1797061906.7903457
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Portable Markdown – A PDF Alternative",
+  "link": "https://portablemarkdown.com",
+  "t": 1797061906.7903457
+ },
+ {
+  "cat": "IT général",
+  "src": "Ars Technica",
+  "title": "VMware now requires “entitlement-verified logins” to access support articles",
+  "link": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+  "t": 1797061906.7903457
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Monétisation/Côte d’Ivoire : Le bout du tunnel pour les créateurs de contenu web - Digital Business Africa",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWVlXblhjUnBnYmNmNDJRVWtUNmZGUGtNZVFUN1h4bnJubHFIWXhKUUVUb204VnVxeno4WUlNZ2NObEJwUEVJVWFxM1hJSThxX0NRVmhDVU4zMEctNXB3ZXdiZndLWG5XSGtHXy1xbFZpNjJkcHlGZnhyZllSa3hxa2F2ZkZsdks4T2FuTy1MMGtvYUpBWVhDMWtWRjY1V1gzcV9LZXNlcFVxX0Eyem45bTZ4OA?oc=5",
+  "t": 1797061906.7903457
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "L'Expression: Nationale - Alger relance la coopération numérique africaine - L'Expression",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYVNSOUpBdmFJdVd6eEFsaVhoOFdNOTNiUXgtZWJYOHJTSmN5b1dMUWdBM0pwR2Z5ZzZRTllnMTFaMkN6RDBXY3pTR3pqU2lPLWtXNUZ3S1VKVDBBRTZqR1ZPeWl5cTRMS29ndy1ad3M4QzBQWVpsbjJYdk9IcWFUNTVhNUlsNTdqVjgzNEI2SEYzdFl4TENmMGdBZw?oc=5",
+  "t": 1797061906.7903457
+ }
+]
