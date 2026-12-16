@@ -327,5 +327,271 @@
   "title": "Apple sécurise la mémoire de ses modems avec un accord de 8,5 Md$ avec Micron",
   "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/apple-securise-la-memoire-de-ses-modems-avec-un-accord-de-8-5-md-avec-micron",
   "t": 1797441671.5264354
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CISA KEV",
+  "title": "CVE-2022-0342 : Zyxel Multiple Firewalls, Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
+  "t": 1797463698.7889473
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CISA KEV",
+  "title": "CVE-2023-45648 : Apache Tomcat, Apache Tomcat Improper Input Validation Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
+  "t": 1797463698.7889473
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CISA KEV",
+  "title": "CVE-2024-37152 : Argo Project Argo CD, Argo Project Argo CD Improper Authentication Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
+  "t": 1797463698.7889473
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CISA KEV",
+  "title": "CVE-2024-25608 : Liferay Portal and DXP, Liferay Portal and DXP Open Redirect Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608",
+  "t": 1797463698.7889473
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CISA KEV",
+  "title": "CVE-2024-38474 : Apache HTTP Server, Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
+  "t": 1797463698.7889473
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CISA KEV",
+  "title": "CVE-2025-46337 : ADOdb ADOdb, ADOdb SQL Injection Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
+  "t": 1797463698.7889473
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CISA KEV",
+  "title": "CVE-2025-4388 : Liferay Portal and DXP, Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
+  "t": 1797463698.7889473
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CISA KEV",
+  "title": "CVE-2025-4123 : Grafana Grafana, Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
+  "t": 1797463698.7889473
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CISA KEV",
+  "title": "CVE-2025-4576 : Liferay Portal and DXP, Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
+  "t": 1797463698.7889473
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CISA KEV",
+  "title": "CVE-2025-54249 : Adobe Experience Manager, Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
+  "t": 1797463698.7889473
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CISA KEV",
+  "title": "CVE-2026-41225 : F5 BIG-IP, F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
+  "t": 1797463698.7889473
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CISA KEV",
+  "title": "CVE-2026-58073 : Veeam Service Provider Console, Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
+  "t": 1797463698.7889473
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CISA KEV",
+  "title": "CVE-2026-58072 : Veeam Service Provider Console, Veeam Service Provider Console Path Traversal Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
+  "t": 1797463698.7889473
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CISA KEV",
+  "title": "CVE-2026-86934 : Claris FileMaker Server, Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
+  "t": 1797463698.7889473
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CISA KEV",
+  "title": "CVE-2025-29927 : Vercel Next.js, Vercel Next.js Improper Authorization Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
+  "t": 1797463698.7889473
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CISA KEV",
+  "title": "CVE-2026-120017 : SAP NetWeaver AS ABAP and ABAP Platform, SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
+  "t": 1797463698.7889473
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CISA KEV",
+  "title": "CVE-2024-3157 : Google Chromium, Google Chromium Out-of-Bounds Write Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
+  "t": 1797463698.7889473
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CISA KEV",
+  "title": "CVE-2022-26771 : Apple Multiple Products, Apple Multiple Products Out-of-Bounds Write Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
+  "t": 1797463698.7889473
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CISA KEV",
+  "title": "CVE-2022-32793 : Apple Multiple Products, Apple Multiple Products Out-of-Bounds Write Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
+  "t": 1797463698.7889473
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+  "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+  "t": 1797463698.7889473
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+  "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+  "t": 1797463698.7889473
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+  "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+  "t": 1797463698.7889473
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Resy dining reservation service taken offline after security incident",
+  "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+  "t": 1797463698.7889473
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Hostelworld data breach exposes guest bookings, contact details",
+  "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+  "t": 1797463698.7889473
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+  "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+  "t": 1797463698.7889473
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+  "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+  "t": 1797463698.7889473
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+  "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+  "t": 1797463698.7889473
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Micron and Apple expand partnership with American-made memory",
+  "link": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+  "t": 1797463698.7889473
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Opensky – Open-source alternative to OpenAI Skydive",
+  "link": "https://github.com/saadkamal/opensky",
+  "t": 1797463698.7889473
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+  "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+  "t": 1797463698.7889473
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Gemini Titanium",
+  "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "t": 1797463698.7889473
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Allstate has been attacked almost continuously by AI tools",
+  "link": "https://www.allstate.com/serviceupdate",
+  "t": 1797463698.7889473
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "AI undermines decades of research on effective problem solving",
+  "link": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+  "t": 1797463698.7889473
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "The end of Anna's Archive",
+  "link": "https://annas-archive.gl/",
+  "t": 1797463698.7889473
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Own Your Phone Initiative",
+  "link": "https://www.ownyourphone.org/",
+  "t": 1797463698.7889473
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Soudan du Sud : MTN et l’UNICEF misent sur le mobile pour diffuser l’information - AGENCE ECOFIN",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPalNjX2VzT05hUk91VmdvT2l3MGRaUFNDVmxSUGNVb2RFc0JxMFpNSm5PRFVrQVZDNlNvTTV0VG16eGx6SjZ4MVY1S001c1VUZU1sZVBFZzJyRFNfZFlmSHB3S3BCVGNxZXVhSW9BSldXOGVmZ3pXdnh4VnNLWGxnNlhmMjVFbW1KWXgyUjlXNXlFVU80aVJadlJDN1Q2NklQRlFhV2Voa3JYbEkyY1Y5REVETmxvOUN1c2U0Ulp4elZxU2Q2XzlNemdVR2FmUDlIOEtlRTY1cw?oc=5",
+  "t": 1797463698.7889473
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Djibouti/FAJO 2026 : les journaux officiels africains menacés par la rapidité de l’IA - Digital Business Africa",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTjhzNGVjNjRNOVd2S3FhdFFZWTF6ZjdlYW5GX3psMnJIUU81eEI0ZTluRUpHbkhMaG8teXJ4Ui1aSDZKSTdjaGFiRVkyMWthV2NocllOd05EQ25pTGluU2lyT1lDTXFMNDhXMkprS1k1T00yOVF4RHhLZXNDcjR5RGt6SU1vT21TTjB6SUw0UHJJMk00NTFoLVMwbURIYXpGU2puaG1VdDQtUzNWZjFpZ0hQbTRSeUE4NEE?oc=5",
+  "t": 1797463698.7889473
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Éthiopie : Ethio Telecom élargit les possibilités de paiement international avec une carte virtuelle - AGENCE ECOFIN",
+  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVEhod0hTRXlvTDFXNGtXcXBUb1FnMFpWQ0N5c1VPVDI4WUR0REtFUndTbEhKM3FNUzV4bHhGME43Vl95ZkFpZ1NBaGFwZHVHdXlMVmo1M0FYYWU1c2R6X0U3cHdmbE1EZVlobi1NNUt0M3V2T3dBNEpkQW45b3VQVUNsNEJSSF91YTZ3Q3hnLW5wMWdXRkZSSnpINEJLN0F1VHliQ1FsSkxiNXh6bXExcFF2ZUNlVXpIR09LcmRBMTVxMGY2YTZJVmhtQ213b1hCRWMwWl9tWV8tdTVia1FmRVhQZW4yd2JBMjFxVU52TmM1QQ?oc=5",
+  "t": 1797463698.7889473
  }
 ]
