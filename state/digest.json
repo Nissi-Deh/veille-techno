@@ -1,1 +1,254 @@
-[]
+[
+ {
+  "cat": "Cybersécurité",
+  "src": "CISA KEV",
+  "title": "CVE-2026-123903 : Broadcom VMware vCenter Server, Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+  "t": 1797401772.8930364
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CISA KEV",
+  "title": "CVE-2026-142119 : ONLYOFFICE Workspace, ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
+  "t": 1797401772.8930364
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Cloud security: Credentials can be rotated, but trust can't",
+  "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+  "t": 1797401772.8930364
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Trend Micro discloses data breach after NemesIIS attacks",
+  "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+  "t": 1797401772.8930364
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+  "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+  "t": 1797401772.8930364
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+  "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+  "t": 1797401772.8930364
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+  "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+  "t": 1797401772.8930364
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+  "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+  "t": 1797401772.8930364
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+  "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+  "t": 1797401772.8930364
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+  "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+  "t": 1797401772.8930364
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+  "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+  "t": 1797401772.8930364
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+  "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+  "t": 1797401772.8930364
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "Krebs on Security",
+  "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+  "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+  "t": 1797401772.8930364
+ },
+ {
+  "cat": "IA",
+  "src": "OpenAI",
+  "title": "How Meesho lets AI clear low-risk pull requests",
+  "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+  "t": 1797401772.8930364
+ },
+ {
+  "cat": "IA",
+  "src": "OpenAI",
+  "title": "AI use is accelerating. So is the gap between companies.",
+  "link": "https://openai.com/index/enterprise-ai-in-2027",
+  "t": 1797401772.8930364
+ },
+ {
+  "cat": "IA",
+  "src": "OpenAI",
+  "title": "Dynamic Weird Machine Programming",
+  "link": "https://openai.com/index/dynamic-weird-machine-programming",
+  "t": 1797401772.8930364
+ },
+ {
+  "cat": "IA",
+  "src": "OpenAI",
+  "title": "The judgement bubble",
+  "link": "https://openai.com/index/the-judgement-bubble",
+  "t": 1797401772.8930364
+ },
+ {
+  "cat": "IA",
+  "src": "Hugging Face",
+  "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+  "link": "https://huggingface.co/blog/phonon-small",
+  "t": 1797401772.8930364
+ },
+ {
+  "cat": "IA",
+  "src": "Hugging Face",
+  "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+  "link": "https://huggingface.co/blog/diffusersjs",
+  "t": 1797401772.8930364
+ },
+ {
+  "cat": "IA",
+  "src": "Hugging Face",
+  "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+  "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+  "t": 1797401772.8930364
+ },
+ {
+  "cat": "IA",
+  "src": "Hugging Face",
+  "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+  "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+  "t": 1797401772.8930364
+ },
+ {
+  "cat": "IA",
+  "src": "Hugging Face",
+  "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+  "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+  "t": 1797401772.8930364
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Go Contributions in the LLM Era",
+  "link": "https://go.dev/blog/llm-era",
+  "t": 1797401772.8930364
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Researcher releases iOS zero-day after no response from Apple",
+  "link": "https://github.com/lostfnm/hotd0g",
+  "t": 1797401772.8930364
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+  "link": "https://news.ycombinator.com/item?id=50908326",
+  "t": 1797401772.8930364
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "OpenPilot 1.0",
+  "link": "https://blog.comma.ai/openpilot1.0/",
+  "t": 1797401772.8930364
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+  "link": "https://www.health100.com/phr_privacy_policy",
+  "t": 1797401772.8930364
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Gemini Decision 2",
+  "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+  "t": 1797401772.8930364
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+  "link": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+  "t": 1797401772.8930364
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "We call upon Congress to protect open source and open-weight A.I.",
+  "link": "https://openintelligence.foundation/protect-open-models/",
+  "t": 1797401772.8930364
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "La dépendance aux satellites fragilise la résilience des infrastructures critiques européennes",
+  "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/la-dependance-aux-satellites-fragilise-la-resilience-des-infrastructures-critiques-europeennes",
+  "t": 1797401772.8930364
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Cloudflare veut rapprocher ses infrastructures des entreprises pour faire tourner les agents IA",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/cloudflare-veut-rapprocher-ses-infrastructures-des-entreprises-pour-faire-tourner-les-agents-ia",
+  "t": 1797401772.8930364
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Les puces mémoire attendues en baisse à partir de 2028",
+  "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/les-puces-memoire-attendues-en-baisse-a-partir-de-2028",
+  "t": 1797401772.8930364
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Proton lance Lumo Code, un agent IA open source pour les développeurs",
+  "link": "https://www.lemondeinformatique.fr/poste-travail/proton-lance-lumo-code-un-agent-ia-open-source-pour-les-developpeurs",
+  "t": 1797401772.8930364
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "ANTIC / cybersécurité CM",
+  "title": "Cybersécurité : le Japon s’allie à OpenAI pour mieux combattre les cybermenaces grâce à l’IA - Cameroun24",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQLWFsNmdTeXZOQ1Z3R1BSaDRBOHpKei02dmtzaDh1RVprblJ6Z2VxSHRKMnFYdXFrTVd1TGIzTVUtUWpURDg2SmJPMWV4YmFWcVJHakhfR1BCWWMwZjh3d1JNaUFLZFlsRGhXSDFhcll4WU9HTFkzUmI1NmNkdnFlVEpoQVd4WUlkRVJ0RlNWSWRIZXh5ZWdOdlNmZ2RqMklOaF8xTTIzWDloQXJGS3BLSDJaYmt1RDZaS2hJS1VCT3YzWlJwcWlTaTJ3?oc=5",
+  "t": 1797401772.8930364
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "ANTIC / cybersécurité CM",
+  "title": "Nguon 2026 : Njifon Sahadou Badaroudine reçoit pour la deuxième fois le prix Jeunesse Innovation et Tech - Journal du Cameroun",
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMTgzcERWeUxaNmtUclhHMkswLU1sYXZHYWVTTFNVX0UzSTNwZHpmem9OaFl2YmtxbTJEUkpmd25nanBCX1dMWl9pMWVqa3ZRN3dTSmlVcHFBTFVyamZyX0xqWlFQTWhubTROMDlDZ2hoc0tZdW1KOTY4cjhqY2tkcXNfOVBCVURDbXBYN1ZNU0dKV2hzUUR1S3h4czF2d2Z1U1hHRzluU3RnY3VDZDZPdG1rN1JON0YzS09pV2hXcFlTT3lqTjNwSjM2N1ZieHFrenc?oc=5",
+  "t": 1797401772.8930364
+ }
+]
