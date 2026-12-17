@@ -1,1 +1,310 @@
-[]
+[
+ {
+  "cat": "Pannes",
+  "src": "Outlook/M365 (Hacker News)",
+  "title": "Global Cyber Threat and Digital Trust Outlook 2026–2027",
+  "link": "https://treeix.com/global-cyber-threat-digital-trust-outlook-2026-2027/",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "Pannes",
+  "src": "Outlook/M365 (Hacker News)",
+  "title": "Microsoft 365 SoftSeal and ADV260002: what to check on your domain",
+  "link": "https://dmarcguard.io/blog/microsoft-365-softseal-adv260002/",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "Pannes",
+  "src": "Outlook/M365 (Hacker News)",
+  "title": "Kuriko now allows safe vibe-coding on AWS and Azure",
+  "link": "https://www.kuriko.dev",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "Pannes",
+  "src": "Outlook/M365 (Hacker News)",
+  "title": "Microsoft extends Classic Outlook support to 2035 and postpones forced upgrade",
+  "link": "https://www.reddit.com/r/sysadmin/comments/1ym6x4b/microsoft_extends_classic_outlook_support_to_2035/",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "Pannes",
+  "src": "Outlook/M365 (Hacker News)",
+  "title": "Classic Outlook just won: Microsoft extends support by 6 years",
+  "link": "https://www.windowslatest.com/2026/12/16/classic-outlook-just-won-microsoft-adds-six-more-years-of-support-to-at-least-2035-and-stops-forcing-the-switch-to-new-outlook-on-windows/",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "Pannes",
+  "src": "Outlook/M365 (Hacker News)",
+  "title": "Microsoft is removing BIOS support from Windows 11 for \"security\" reasons",
+  "link": "https://www.techspot.com/news/114970-microsoft-removing-bios-support-windows-11-security-reasons.html",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "Pannes",
+  "src": "Outlook/M365 (Hacker News)",
+  "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+  "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "Pannes",
+  "src": "Outlook/M365 (Hacker News)",
+  "title": "Microsoft appears to skip WinUI for GPUI in rebuilt Xbox PC app",
+  "link": "https://www.windowslatest.com/2026/12/16/even-microsofts-own-engineers-are-skipping-windows-11s-winui-as-its-rebuilt-xbox-app-uses-rust-and-gpui-instead-and-boots-in-under-two-seconds/",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "Pannes",
+  "src": "Outlook/M365 (Hacker News)",
+  "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "Pannes",
+  "src": "Outlook/M365 (Hacker News)",
+  "title": "Pre-read email/PDF MCP vs. ChatGPT Outlook: 50-pair zero-hints benchmark",
+  "link": "https://ultranaut.ai/benchmark",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Multiples vulnérabilités dans Samba (11 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1727/",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (11 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1726/",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "TikTok fined $2 bilion in Europe over addictive design",
+  "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+  "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+  "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+  "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+  "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+  "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+  "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+  "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+  "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+  "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+  "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "IA",
+  "src": "Hugging Face",
+  "title": "SmolSwarm: learning to collaborate through self-distillation",
+  "link": "https://huggingface.co/blog/smolswarm",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "IA",
+  "src": "Hugging Face",
+  "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+  "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Upcoming Critical PHP Security Release",
+  "link": "https://www.php.net/archive/2026.php",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+  "link": "https://wisdomtable.ai/",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+  "link": "https://news.ycombinator.com/item?id=50933107",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Bill C-22's passage is a generational mistake",
+  "link": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Replit rachète Cline pour renforcer son offre de développement logiciel avec l'IA",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/replit-rachete-cline-pour-renforcer-son-offre-de-developpement-logiciel-avec-l-ia",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "PHP prépare de nouveaux correctifs pour des failles critiques",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-prepare-de-nouveaux-correctifs-pour-des-failles-critiques",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "IA : quatre États américains veulent suspendre le développement des modèles jugés à haut risque",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-quatre-etats-americains-veulent-suspendre-le-developpement-des-modeles-juges-a-haut-risque",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Une faille critique dans les pare-feux Cisco activement exploitée",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/une-faille-critique-dans-les-pare-feux-cisco-activement-exploitee",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "TikTok écope d'une amende de 1,91 Md€ pour sa conception jugée addictive",
+  "link": "https://www.lemondeinformatique.fr/applications-developpement/tiktok-ecope-de-1-91-md-d-amende-pour-sa-conception-jugee-addictive",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Pénurie de mémoire : 50 millions de smartphones pourraient intégrer des puces recyclées en 2027",
+  "link": "https://www.lemondeinformatique.fr/it-direction/penurie-de-memoire-50-millions-de-smartphones-pourraient-integrer-des-puces-recyclees-en-2027",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "I-Tracing mise sur l'IA agentique pour accélérer la qualification des vulnérabilités critiques",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/i-tracing-mise-sur-l-ia-agentique-pour-accelerer-la-qualification-des-vulnerabilites-critiques",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Anthropic s'associe à Arm pour permettre aux agents IA de piloter des équipements physiques",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-s-associe-a-arm-pour-permettre-aux-agents-ia-de-piloter-des-equipements-physiques",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Perplexity dévoile Hydra 1 Flash, un modèle ouvert conçu pour la recherche web multi-agents",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/perplexity-devoile-hydra-1-flash-un-modele-ouvert-concu-pour-la-recherche-web-multi-agents",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Cohere lance North Code, une plateforme de développement assisté par IA sous contrôle des entreprises",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/cohere-lance-north-code-une-plateforme-de-developpement-assiste-par-ia-sous-controle-des-entreprises",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Pare-feu Cisco : le CERT-FR alerte sur une vulnérabilité critique activement exploitée",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pare-feu-cisco-le-cert-fr-alerte-sur-une-vulnerabilite-critique-activement-exploitee",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "25 idées de business en ligne à lancer en 2026 - Hostinger",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCbnM1NmpQWjBtSzhZTDEyakZkRGRoYzJyWEV0YWowWGVacHR6QXJRaHduc2RBdW9FMjBJUDVXVkpmU01uWlJRWF90c04wYUVvdU1qUFFCOEkycGFNUUJJOF9zbGZra2loOUx1RzNFSUZ0T2pU?oc=5",
+  "t": 1797525622.178963
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Services publics, connectivité : le Mozambique prépare sa mue numérique - AGENCE ECOFIN",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNM2xZanVxT2x4RW9CdTZpdDBKNzFUNW05NDc4VVdJU3Zfanl2MTdrYmNhTGZjU1p6cXRBNHZKQ3RfOGtHLVYxQThVeEdicnRFcTBkQVNHaHpCV21aMGNtUXJjM1h3Tnh2WmtlSi1XejNJSDZYbjdnanItN1R2N2lNbVFBQzJzZVYxczFWTkg5QkJlVkJKUEN4NThuamc0QVlWZE9FSmpPdDFET1lmcUFDRjJwTEpxNi0ydGhJTzExa1pNdG8ycy1wNVdn?oc=5",
+  "t": 1797525622.178963
+ }
+]
