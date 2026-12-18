@@ -1,1 +1,149 @@
-[]
+[
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Multiples vulnérabilités dans Microsoft Windows (11 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1731/",
+  "t": 1797610300.317737
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Vulnérabilité dans Traefik (11 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1730/",
+  "t": 1797610300.317737
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+  "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+  "t": 1797610300.317737
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+  "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+  "t": 1797610300.317737
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+  "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+  "t": 1797610300.317737
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+  "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+  "t": 1797610300.317737
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+  "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+  "t": 1797610300.317737
+ },
+ {
+  "cat": "IA",
+  "src": "Hugging Face",
+  "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+  "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+  "t": 1797610300.317737
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+  "link": "https://github.com/jonathanmuller/NoModem",
+  "t": 1797610300.317737
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "IP address retention by ISPs approved in Germany",
+  "link": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+  "t": 1797610300.317737
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Everything Is Shit Now",
+  "link": "https://enshittification.peng.ly/",
+  "t": 1797610300.317737
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Long Live Anna's Archive",
+  "link": "https://murugappan.com/long-live-annas-archive/",
+  "t": 1797610300.317737
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "VMware : trois failles critiques permettent de s'échapper d'une machine virtuelle",
+  "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/vmware-trois-failles-critiques-permettent-de-s-echapper-d-une-machine-virtuelle",
+  "t": 1797610300.317737
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "LinkedIn enrichit ses abonnements Premium pour les entreprises",
+  "link": "https://www.lemondeinformatique.fr/applications-developpement/linkedin-enrichit-ses-abonnements-premium-pour-les-entreprises",
+  "t": 1797610300.317737
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Face aux progrès de l'IA, l'Anssi recommande de renforcer la cryptographie RSA et ECC",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/face-aux-progres-de-l-ia-l-anssi-recommande-de-renforcer-la-cryptographie-rsa-et-ecc",
+  "t": 1797610300.317737
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Meta prépare Muse for Enterprise pour conquérir les grands comptes",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/meta-prepare-muse-for-enterprise-pour-conquerir-les-grands-comptes",
+  "t": 1797610300.317737
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Régulation numérique : Meta débouté par la justice britannique face à Ofcom",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/regulation-numerique-meta-deboute-par-la-justice-britannique-face-a-ofcom",
+  "t": 1797610300.317737
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Vsora, la puce IA française qui veut bousculer Nvidia sur le marché de l'inférence",
+  "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/vsora-la-puce-ia-francaise-qui-veut-bousculer-nvidia-sur-le-marche-de-l-inference",
+  "t": 1797610300.317737
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Nvidia renforce la surveillance des utilisateurs de ses puces chez les fournisseurs cloud",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-renforce-la-surveillance-des-utilisateurs-de-ses-puces-chez-les-fournisseurs-cloud",
+  "t": 1797610300.317737
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "RDC : plus de 11 000 km de fibre, IA et 5G comme nouveaux chantiers numériques annoncés - AGENCE ECOFIN",
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTzJOSTRRcE9tY0dCajgwVTNsZFdTSGw1YXBua05uNm5kWUhVOU5uQXMtSnk0bk1hS1MzcU5Ec2pwd09nZ1RvYTRZbGkxRlFaRlRyMUNPTWQyVFh0WGFha0NJQVJjbmVRamtfcHY1VHZ6aU5qWGUzYmFGckJLUXhTczJucWFDaDAyRGNyWTl2ZWd3QmV1eHhFUGxocFltZ1B4LXFnSW5tVmV5Q1hmLUtjQ2RTVkVQYXBUR0hUTklzQmJhYmN2akRmQXlROEFHbmVGNFVKdHhjMk41bzlEVXZR?oc=5",
+  "t": 1797610300.317737
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Éthiopie : Safaricom s'associe à Wingu Africa pour développer ses services cloud - AGENCE ECOFIN",
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbFVMN2VaNFROSThERElMRDlpZENQMnpHelFNeTFuemd3YkFVbWtIRkFhdHVQaktYN1BuSVh2QXdiQzJhRHRORXRNbFlmRXJkRjJKSzVfYjJHazl5MkRNSmFUUUtZUU90R2JVLVBJbXU5QW9qZUlfMlhPSmJBMktIcEVxRDhNYVR2M0NfY09rZkIxemZvVHpDTEJYRFJvSzZBR3dfR0FrWG82NDBuXzloMm9PT3Z4dE5HMzFQRGVtSWR1Qkk5ZjFWUk9JTk84ZWZLQ0JoTGtn?oc=5",
+  "t": 1797610300.317737
+ }
+]
