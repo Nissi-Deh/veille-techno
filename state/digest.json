@@ -467,5 +467,159 @@
   "title": "1Password autofill leaked name, email and partial card numbers",
   "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
   "t": 1797565625.2888372
+ },
+ {
+  "cat": "Pannes",
+  "src": "Outlook/M365 (Hacker News)",
+  "title": "Hardcoded Azure Functions API Key in Built 709 Employee Records, 5,567 Records",
+  "link": "https://www.nonnobis.io/built",
+  "t": 1797588368.3314612
+ },
+ {
+  "cat": "Pannes",
+  "src": "Outlook/M365 (Hacker News)",
+  "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+  "t": 1797588368.3314612
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Vulnérabilité dans Stormshield Network Security (11 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1729/",
+  "t": 1797588368.3314612
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Multiples vulnérabilités dans PostgreSQL (11 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1728/",
+  "t": 1797588368.3314612
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "1Password links November security breach to fake job interview",
+  "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+  "t": 1797588368.3314612
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+  "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+  "t": 1797588368.3314612
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+  "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+  "t": 1797588368.3314612
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+  "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+  "t": 1797588368.3314612
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+  "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+  "t": 1797588368.3314612
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+  "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+  "t": 1797588368.3314612
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+  "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+  "t": 1797588368.3314612
+ },
+ {
+  "cat": "IA",
+  "src": "Hugging Face",
+  "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+  "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+  "t": 1797588368.3314612
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Gmail \"Send as\" for third-party accounts is staying",
+  "link": "https://support.google.com/mail/answer/17101213?hl=en",
+  "t": 1797588368.3314612
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+  "link": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+  "t": 1797588368.3314612
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Magnolia, a free post-quantum CA operated in Europe",
+  "link": "https://blog.magnolia-ca.eu/hello/",
+  "t": 1797588368.3314612
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Keycloak authentication bypass/account takeover vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+  "t": 1797588368.3314612
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "The Hacker News community in your city",
+  "link": "https://meet.hn",
+  "t": 1797588368.3314612
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Mistral 5 Nano et Flash : Mistral AI s'attaque aux coûts d'inférence avec Nvidia",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/mistral-5-nano-et-flash-mistral-ai-s-attaque-aux-couts-d-inference-avec-nvidia",
+  "t": 1797588368.3314612
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Salesforce développe des agents IA capables d'améliorer ses propres modèles",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/salesforce-developpe-des-agents-ia-capables-d-ameliorer-ses-propres-modeles",
+  "t": 1797588368.3314612
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Puces IA : Huawei vise plus de deux millions d'Ascend en 2027 malgré la pénurie de mémoire HBM",
+  "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/puces-ia-huawei-vise-plus-de-deux-millions-d-ascend-en-2027-malgre-la-penurie-de-memoire-hbm",
+  "t": 1797588368.3314612
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Amazon adapte sa logistique pour livrer des produits frais le jour même en Île-de-France",
+  "link": "https://www.lemondeinformatique.fr/it-direction/amazon-adapte-sa-logistique-pour-livrer-des-produits-frais-le-jour-meme-en-ile-de-france",
+  "t": 1797588368.3314612
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Anthropic étend les capacités vocales de Claude",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-etend-les-capacites-vocales-de-claude",
+  "t": 1797588368.3314612
  }
 ]
