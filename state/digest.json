@@ -145,5 +145,145 @@
   "title": "Éthiopie : Safaricom s'associe à Wingu Africa pour développer ses services cloud - AGENCE ECOFIN",
   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbFVMN2VaNFROSThERElMRDlpZENQMnpHelFNeTFuemd3YkFVbWtIRkFhdHVQaktYN1BuSVh2QXdiQzJhRHRORXRNbFlmRXJkRjJKSzVfYjJHazl5MkRNSmFUUUtZUU90R2JVLVBJbXU5QW9qZUlfMlhPSmJBMktIcEVxRDhNYVR2M0NfY09rZkIxemZvVHpDTEJYRFJvSzZBR3dfR0FrWG82NDBuXzloMm9PT3Z4dE5HMzFQRGVtSWR1Qkk5ZjFWUk9JTk84ZWZLQ0JoTGtn?oc=5",
   "t": 1797610300.317737
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CISA KEV",
+  "title": "CVE-2026-146879 : Mitel MiCollab, Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
+  "t": 1797625876.8516662
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CISA KEV",
+  "title": "CVE-2026-146888 : Mitel MiCollab, Mitel MiCollab OS Command Injection Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
+  "t": 1797625876.8516662
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CISA KEV",
+  "title": "CVE-2026-152079 : Acronis Acronis Backup, Acronis Backup OS Command Injection Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+  "t": 1797625876.8516662
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CISA KEV",
+  "title": "CVE-2026-152070 : Acronis Acronis Backup, Acronis Backup Improper Authorization Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
+  "t": 1797625876.8516662
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Side-channel attack could leak 1Password vault data to any site",
+  "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+  "t": 1797625876.8516662
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+  "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+  "t": 1797625876.8516662
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+  "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+  "t": 1797625876.8516662
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+  "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+  "t": 1797625876.8516662
+ },
+ {
+  "cat": "IA",
+  "src": "OpenAI",
+  "title": "Market beyond your means",
+  "link": "https://openai.com/index/market-beyond-your-means",
+  "t": 1797625876.8516662
+ },
+ {
+  "cat": "IA",
+  "src": "OpenAI",
+  "title": "Introducing GPT-Live-1.2 with full-duplex video",
+  "link": "https://openai.com/index/introducing-gpt-live-1-2",
+  "t": 1797625876.8516662
+ },
+ {
+  "cat": "IA",
+  "src": "OpenAI",
+  "title": "How we built Intelligent UI in ChatGPT",
+  "link": "https://openai.com/index/how-we-built-intelligent-ui",
+  "t": 1797625876.8516662
+ },
+ {
+  "cat": "IA",
+  "src": "OpenAI",
+  "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+  "link": "https://openai.com/index/human-oversight-of-ai-research",
+  "t": 1797625876.8516662
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Lies, Damned Lies, and AI Benchmarks",
+  "link": "https://hamel.dev/blog/posts/benchmarks/",
+  "t": 1797625876.8516662
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "GPT‑Live‑1.2 with full-duplex video",
+  "link": "https://openai.com/index/introducing-gpt-live-1-2/",
+  "t": 1797625876.8516662
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Anthropic's Rattle Language",
+  "link": "https://github.com/anthropics/rattle",
+  "t": 1797625876.8516662
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Gemini Helium",
+  "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+  "t": 1797625876.8516662
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Anna's Archive Torrent Swarm Triage",
+  "link": "https://project-elyx.github.io/ATor/",
+  "t": 1797625876.8516662
+ },
+ {
+  "cat": "IT général",
+  "src": "Ars Technica",
+  "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+  "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+  "t": 1797625876.8516662
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Qualcomm confirme des suppressions de postes dans le monde et chez Alphawave",
+  "link": "https://www.lemondeinformatique.fr/it-direction/qualcomm-confirme-des-suppressions-de-postes-dans-le-monde-et-chez-alphawave",
+  "t": 1797625876.8516662
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Google lance Gemini Helium, un modèle taillé pour les architectures multi-agents",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/google-lance-gemini-helium-un-modele-taille-pour-les-architectures-multi-agents",
+  "t": 1797625876.8516662
  }
 ]
