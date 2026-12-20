@@ -61,5 +61,19 @@
   "title": "Anthropic restreint l'usage de Claude pour la recherche et l'entraînement des LLM",
   "link": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-restreint-l-usage-de-claude-pour-la-recherche-et-l-entrainement-des-llm",
   "t": 1797795419.926634
+ },
+ {
+  "cat": "Pannes",
+  "src": "Outlook/M365 (Hacker News)",
+  "title": "Arch Linux on the 2013 Microsoft Surface 2 (Kernel: Mainline 7.4)",
+  "link": "https://github.com/sidchintamaneni/surface-2-arch-linux",
+  "t": 1797806832.9061775
+ },
+ {
+  "cat": "Pannes",
+  "src": "Outlook/M365 (Hacker News)",
+  "title": "Advancing Claude for Microsoft 365",
+  "link": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+  "t": 1797806832.9061775
  }
 ]
