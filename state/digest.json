@@ -152,5 +152,19 @@
   "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
   "link": "https://news.ycombinator.com/item?id=50968901",
   "t": 1797725104.5937438
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "1Password to stop using Linux devices after fake job interview led to breach",
+  "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+  "t": 1797742108.992026
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Don't pay Claude API rates",
+  "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+  "t": 1797742108.992026
  }
 ]
