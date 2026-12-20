@@ -1,1 +1,44 @@
-[]
+[
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "City Wikis could make the internet kinda fun again",
+  "link": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+  "t": 1797781559.5768044
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+  "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+  "t": 1797781559.5768044
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "TypeScript's new Content Mapper API is a big deal",
+  "link": "https://colinhacks.com/essays/typescript-content-mappers",
+  "t": 1797781559.5768044
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+  "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+  "t": 1797781559.5768044
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Block Anthropic traffic from your websites",
+  "link": "https://github.com/LEXUGE/robotic",
+  "t": 1797781559.5768044
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Où en est la libéralisation du secteur télécoms à Djibouti, 12 ans après les prémices ? - AGENCE ECOFIN",
+  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPalVzRnc4OTJkYUQzZFRwRGIzRFlySjFTTlYwZG1lOXRCSUZWZ1pQYVZTRGFYcnVXR3pzUGx3YnBOTDFkOWoxdUY2OUlOcmppNHRqeFdPRlB3a1JBcUtzQXpZLXphcUpkOEtJTlFwY0tESExyOERKcUx4S05leldFNF8yQnNBLXZXX25hcVFQWERWWkJyd1pvR0E3MHhpUllKUmtBRXJHZ0x4T0RWcnFoUHZDaXNtM3JUT1lOcUNYU2prMWQzZS1IM0d2Sk1mZGd6M2NmeGo3bG9YaUVlcmc?oc=5",
+  "t": 1797781559.5768044
+ }
+]
