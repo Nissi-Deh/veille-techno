@@ -138,5 +138,19 @@
   "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
   "link": "https://news.ycombinator.com/item?id=50968353",
   "t": 1797716716.9224586
+ },
+ {
+  "cat": "Pannes",
+  "src": "Outlook/M365 (Hacker News)",
+  "title": "Kubernetes CAPZ flaws (CVSS 9.9) let tenants steal namespaces' Azure credentials",
+  "link": "https://github.com/kubernetes-sigs/cluster-api-provider-azure/security/advisories/GHSA-hxf7-fh84-qwmh",
+  "t": 1797725104.5937438
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+  "link": "https://news.ycombinator.com/item?id=50968901",
+  "t": 1797725104.5937438
  }
 ]
