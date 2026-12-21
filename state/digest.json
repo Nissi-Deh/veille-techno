@@ -103,5 +103,19 @@
   "title": "I got a live feed of everyone's Gemini chat titles",
   "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
   "t": 1797816987.6188657
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+  "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+  "t": 1797839475.9152603
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+  "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+  "t": 1797839475.9152603
  }
 ]
