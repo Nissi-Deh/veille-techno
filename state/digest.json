@@ -180,5 +180,187 @@
   "title": "Le PDG de Microsoft alerte sur le coût croissant de la cybersécurité face à l'IA",
   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-pdg-de-microsoft-alerte-sur-le-cout-croissant-de-la-cybersecurite-face-a-l-ia",
   "t": 1797873457.6944196
+ },
+ {
+  "cat": "Pannes",
+  "src": "Outlook/M365 (Hacker News)",
+  "title": "Microsoft suggests the nuclear option: reinstall Windows",
+  "link": "https://www.theregister.com/os-platforms/2026/12/21/failed-december-update-install-microsoft-suggests-the-nuclear-option-reinstall-windows/5317933",
+  "t": 1797896345.1813817
+ },
+ {
+  "cat": "Pannes",
+  "src": "Outlook/M365 (Hacker News)",
+  "title": "Show HN: Read-only scanner for extended-support fees on AWS, GCP and Azure",
+  "link": "https://github.com/XiiOps/xiiops-scanner",
+  "t": 1797896345.1813817
+ },
+ {
+  "cat": "Pannes",
+  "src": "Outlook/M365 (Hacker News)",
+  "title": "Compare AWS, Azure, and GCP prices by typing what you want in the URL",
+  "link": "https://instancepricing.com/",
+  "t": 1797896345.1813817
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+  "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+  "t": 1797896345.1813817
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+  "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+  "t": 1797896345.1813817
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+  "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+  "t": 1797896345.1813817
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+  "link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+  "t": 1797896345.1813817
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+  "link": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+  "t": 1797896345.1813817
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+  "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+  "t": 1797896345.1813817
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "Krebs on Security",
+  "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+  "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+  "t": 1797896345.1813817
+ },
+ {
+  "cat": "IA",
+  "src": "OpenAI",
+  "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+  "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+  "t": 1797896345.1813817
+ },
+ {
+  "cat": "IA",
+  "src": "Hugging Face",
+  "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+  "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+  "t": 1797896345.1813817
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+  "link": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+  "t": 1797896345.1813817
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+  "link": "https://openai.com/index/gpt-ada-physics/",
+  "t": 1797896345.1813817
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Pi Roam",
+  "link": "https://pi.dev/roam",
+  "t": 1797896345.1813817
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Google Antigravity on Android and iOS",
+  "link": "https://antigravity.google/blog/antigravity-mobile/",
+  "t": 1797896345.1813817
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Opus 5.6 and Sonnet 5.6",
+  "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+  "t": 1797896345.1813817
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Don't cancel your subscriptions, open-source your traces",
+  "link": "https://www.jonat.li/writing/share-your-traces",
+  "t": 1797896345.1813817
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "ANTIC / cybersécurité CM",
+  "title": "France : les Bleues sacrées championnes d’Europe, SFR démantelé et une cyberattaque à 220 millions d’euros - Cameroun24",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPT2dQWVNIbmVYbEFCZldjbGtTZHVJX0psdDFNd0xwNkotbWlzc2ZQNmdOWGVRdjZjS0hKSEJrUWJRNHp4WUZRLU9xdzlnM2laV0JYcGVfZEM3a2VCVmdFUVBGVERsS1FaOG42ZGMzWGNEOG9JR1lGZl9GRVhObjVoakYtNFVHeTNKWWtSZnA2M3F2a1IwNjEyZ29tVnNmNWxWT0RhVGNRdkJrS0ZPbFB6Mm9LWVdOcWNObTFNYUdkNUxMWDV0SThyRk9mdHluZUZCZm5mZEwteEc0azQ?oc=5",
+  "t": 1797896345.1813817
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "E-gouvernance : le Gabon engage les travaux de son Portail national des services publics pour interconnecter les administrations - Digital Business Africa",
+  "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPV2xha2pmLU12MHUwTWZHcFpKTmUzNHBUWXdETERKMUhncE02NW5aZjA0dnc0TUVkTF9lVUhNNG5CbHdBeDBYaUtobEFmeFAxUGtBOWFyODkzNjk1MS1tM0lQVnZmempUNG1vYkliTmNBcTRxN3pyc3hKRlB6NjJFbzUzVEt2RTJ1SXcyQ3JzSHNaTl9EanRycVVwZWJ6UURFWUZKY1ZOTDQ1V2Z6aWNSZ0g0d1BHdWhIbmQ0VXhuaHBZLTRUVC1BREl6SXJvQmpTN09PWU1ta0FYLXFGLXdHdkNRT1RJQWVReEJ6SmhpWG82cU9O?oc=5",
+  "t": 1797896345.1813817
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Internet : les Seychelles visent un taux de pénétration supérieur à 95 % d’ici 2031 - AGENCE ECOFIN",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcF84N3ZENXlfWVAtNlRTVVFKNUNqcFU2bjV1dm1hX21JRUpfZ0NNaHZxQkw2TFV1dVdWTXRRYkZIOFQ2UExkMFVINTZxcGxnaXJOZVJPVDUzRUpHNnFNbjA3d1YzNllROVVRNDBvYnAzd0ZzWnR1X1RkdWhwR1g5cXJfMm9ySXNwcUI2blhTMXg0OEV3SlJGNHR6QkM2eGt2bjk5VjQwRHo0cXRRaUZMRHg1Nnd3cmRYRHczRjYxVWRVSG1uWU5Fb1RQOWdqalBwTktIaEs4Zw?oc=5",
+  "t": 1797896345.1813817
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Gabon : le consortium émirati Tahaluf - National Pulse Group s’engage à accompagner la digitalisation des services publics - Digital Business Africa",
+  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRlI4cno1cS1mWTVWQW1qcWdnVFhGM3ZURWtjVl9wNk96S1Rieml6UmVDNURZRnFsWWgzZk84S2o2LURfclBSckNMWDBLTy1CWXFVZnlxYWZnN1BnMTNkRm0zUGYtMk1sd1lLZHVzSWROc2tkNGd2bTFsX1BVYTR4MXdycVcwX3J1UGRXMG1jaHFJMzBQV1R6N3dzbFNrRFVOVkNGbFA2aWtpaE5QNW5GR1Z6V2xidjItNk54SXZzTlRHNUpBWkw1SFc2T2ROYTlHWWVYVDRENzhfaWNzeWNJZTBOT3ViTmZC?oc=5",
+  "t": 1797896345.1813817
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Centrafrique : une baisse des tarifs de gros pour rendre Internet plus abordable - AGENCE ECOFIN",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZXd6TjdYRXhSV1pBaUZhRmdhR2ItN0dGeEJ0NUJZTmRwdGI1T19ORlVtU3l3Yi1BSGg2ZVJYNVpfOGFveEtFbkstYWpqOGthWnZuVHVjUnRqX3dhZWZ3S1Z4MS13ZmJvRFY0Z19DU2hPMmFFTGFXQ1N0R0t3X08xRl9lUC1tWVFtcUc3aHNaanZveE13dkk1anctSDc3eVNxajNNRUQwalVTV0pNV01BNDY3c2RCZXVobXdoUG9FUWxJVm9IVnFPeHFIYlAzOWViVURFRTZiOA?oc=5",
+  "t": 1797896345.1813817
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Gabon IA 2030 : le pays présente sa stratégie nationale d’intelligence artificielle et prépare une loi-cadre pour réguler l’IA - Digital Business Africa",
+  "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYkdlVGlWSUtvMHVUczJKX0NqVTVod1VNRkNLaFVFLWh5LUlQekNfVlU4LXZlR2NzNzhHT0YyVzVTQktvZ0l0R0dEd0tTaFJVajFjamwxMnhVYV9RWThJYkIzdzBnRE5YRTV0WU5iLUJGMXdnYWRheGVZT2d4bnpDMHVEdXJpZUVEX1dpZHdsWFM1VkJrb2w0al9Qbk1VZ2prdjZocExhOVMtLV85OTAzc0RRT2FmNDVrOFlHdFRlYzZENXo3RTNCOEdOSmRTU0F5YzBMaXJKMG9TLV9HVmNqQXVmOUV0S29VQUJHMUhPUQ?oc=5",
+  "t": 1797896345.1813817
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Protection des données : Des parlementaires Namibiens s’inspirent au Sénégal - Digital Business Africa",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ2h3R282THRfOXN1dkNUMXUyR3JZZTl5dFdrTmRSZnA3LUtiOFotcFNYakd4WnlvZGdJOGRMd2cwZnF3dkY2OUQyeFBYY1lUcWVNYUhBVFZ0WjBHWE9JN0YwLWQ1Ykd3dnVJNGUwWGdway1mSVJRb0tzUTY1T1RfU28wcGZtcnRGWWp6c3Zzd3I3SXpvT3ZROTBXelhnMVRrUnpkMEFRMW9lT0J2M3c?oc=5",
+  "t": 1797896345.1813817
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Ouganda : Le COMESA et l’État bâtissent les fondations d’un internet moins coûteux - Digital Business Africa",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLVRrOUlaV0Z0RFhXQ0pxSTNUZzhOWTY2RE1hYVlSQWtQY3ZzQ3hDWmhuS3BzcVFhS0MxbS1IbHpsb21ZQ1JTaUZuNm1LekNRSGYzQkJtMkZDZXdxeGpBWFhhTEE4cTNnU1BIT0RMRjUtZjJWdHZXVnhjY0RXaEdHR3ZOTmNLYTB3UU5jeUtOWTY1Q2tnQ0h4WGt0ek9wZWY0RHhrcG9HVU1tekVyZkx4MmNPT0Q?oc=5",
+  "t": 1797896345.1813817
  }
 ]
