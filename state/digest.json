@@ -1,1 +1,184 @@
-[]
+[
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+  "link": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+  "t": 1797873457.6944196
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "LastPass warns of new phishing attacks targeting master passwords",
+  "link": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+  "t": 1797873457.6944196
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Your Post-Quantum Migration Needs Five Deadlines",
+  "link": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+  "t": 1797873457.6944196
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+  "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+  "t": 1797873457.6944196
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+  "link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+  "t": 1797873457.6944196
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+  "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+  "t": 1797873457.6944196
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+  "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+  "t": 1797873457.6944196
+ },
+ {
+  "cat": "IA",
+  "src": "OpenAI",
+  "title": "The next generation of game development",
+  "link": "https://openai.com/index/next-generation-game-development",
+  "t": 1797873457.6944196
+ },
+ {
+  "cat": "IA",
+  "src": "OpenAI",
+  "title": "GPT-Ada helps physicists make progress on decades-old problems",
+  "link": "https://openai.com/index/gpt-ada-physics",
+  "t": 1797873457.6944196
+ },
+ {
+  "cat": "IA",
+  "src": "OpenAI",
+  "title": "Introducing OpenAI Voyager",
+  "link": "https://openai.com/index/voyager",
+  "t": 1797873457.6944196
+ },
+ {
+  "cat": "IA",
+  "src": "Hugging Face",
+  "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+  "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+  "t": 1797873457.6944196
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Unexpected goal drift during use of an internal model",
+  "link": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+  "t": 1797873457.6944196
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+  "link": "https://twitter.com/arthurmensch/status/2134902728568774739",
+  "t": 1797873457.6944196
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Working on Servo and improving the web platform for everyone",
+  "link": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+  "t": 1797873457.6944196
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "OpenAI Voyager",
+  "link": "https://openai.com/index/voyager/",
+  "t": 1797873457.6944196
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Anthropic Wants to End Humanity's Good Fortunes",
+  "link": "https://simmsreeve.com/blog/lucky/",
+  "t": 1797873457.6944196
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Microsoft avance de deux ans son calendrier post-quantique",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-avance-de-deux-ans-son-calendrier-post-quantique",
+  "t": 1797873457.6944196
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Anthropic dévoile Rattle, un langage pour vérifier le code généré par l'IA",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-devoile-rattle-un-langage-pour-verifier-le-code-genere-par-l-ia",
+  "t": 1797873457.6944196
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Nscale : un effondrement partiel fragilise le chantier de son datacenter destiné à Anthropic",
+  "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/nscale-un-effondrement-partiel-fragilise-le-chantier-de-son-datacenter-destine-a-anthropic",
+  "t": 1797873457.6944196
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Bouygues Telecom, Free et Orange officialisent le rachat de SFR pour 20,35 Md€",
+  "link": "https://www.lemondeinformatique.fr/it-direction/bouygues-telecom-free-et-orange-officialisent-le-rachat-de-sfr-pour-20-35-md",
+  "t": 1797873457.6944196
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Cyberattaques du week-end : le préjudice d'Arkéa réévalué à 220 M€",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-du-week-end-le-prejudice-d-arkea-reevalue-a-220-m",
+  "t": 1797873457.6944196
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Puces IA : le Sénat américain renforce les contrôles à l'export après l'affaire Nvidia",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/puces-ia-le-senat-americain-renforce-les-controles-a-l-export-apres-l-affaire-nvidia",
+  "t": 1797873457.6944196
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Yann LeCun, Clément Delangue et Elon Musk contestent les restrictions de Claude sur la recherche en IA",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/les-restrictions-de-claude-sur-la-recherche-en-ia-provoquent-une-levee-de-boucliers",
+  "t": 1797873457.6944196
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Fnac Darty victime d'une cyberattaque : les données personnelles de clients dérobées",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/fnac-darty-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-derobees",
+  "t": 1797873457.6944196
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Avec GPT-Ada, OpenAI réserve ses modèles d'IA de pointe à des partenaires sélectionnés",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/avec-gpt-ada-openai-reserve-ses-modeles-d-ia-de-pointe-a-des-partenaires-selectionnes",
+  "t": 1797873457.6944196
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Le PDG de Microsoft alerte sur le coût croissant de la cybersécurité face à l'IA",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-pdg-de-microsoft-alerte-sur-le-cout-croissant-de-la-cybersecurite-face-a-l-ia",
+  "t": 1797873457.6944196
+ }
+]
