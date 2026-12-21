@@ -75,5 +75,33 @@
   "title": "Advancing Claude for Microsoft 365",
   "link": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
   "t": 1797806832.9061775
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "We Still Need to Memorise",
+  "link": "https://www.dcaulfield.com/memorisation-chatgpt",
+  "t": 1797816987.6188657
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Mistral 5 Architecture Notes",
+  "link": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+  "t": 1797816987.6188657
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Ask HN: What are your predictions for 2027?",
+  "link": "https://news.ycombinator.com/item?id=50977627",
+  "t": 1797816987.6188657
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "I got a live feed of everyone's Gemini chat titles",
+  "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+  "t": 1797816987.6188657
  }
 ]
