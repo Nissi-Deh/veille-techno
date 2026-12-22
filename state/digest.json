@@ -397,5 +397,159 @@
   "title": "\"I can't give you that tokenizer\"",
   "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
   "t": 1797912737.2208912
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
+  "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+  "t": 1797939392.2646976
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+  "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+  "t": 1797939392.2646976
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+  "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+  "t": 1797939392.2646976
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+  "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+  "t": 1797939392.2646976
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+  "link": "https://twitter.com/littmath/status/2135122318204526837",
+  "t": 1797939392.2646976
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+  "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+  "t": 1797939392.2646976
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Kimi K3.2 Flash",
+  "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+  "t": 1797939392.2646976
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+  "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+  "t": 1797939392.2646976
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+  "link": "https://news.ycombinator.com/item?id=51000903",
+  "t": 1797939392.2646976
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+  "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+  "t": 1797939392.2646976
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Ask HN: Where did you move to from Claude Code",
+  "link": "https://news.ycombinator.com/item?id=51002896",
+  "t": 1797939392.2646976
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "I'm canceling my Anthropic Max subscription",
+  "link": "https://news.ycombinator.com/item?id=51002983",
+  "t": 1797939392.2646976
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Orchestration des agents IA : les nouveaux défis de la supply chain",
+  "link": "https://www.lemondeinformatique.fr/it-direction/orchestration-des-agents-ia-les-nouveaux-defis-de-la-supply-chain",
+  "t": 1797939392.2646976
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Claude Opus et Sonnet 5.6 : Anthropic améliore les performances et restreint les usages sensibles",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/claude-opus-et-sonnet-5-6-anthropic-ameliore-les-performances-et-restreint-les-usages-sensibles",
+  "t": 1797939392.2646976
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Avec Voxtral 3.1, Mistral AI talonne Microsoft dans la transcription en français",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/avec-voxtral-3-1-mistral-ai-talonne-microsoft-dans-la-transcription-en-francais",
+  "t": 1797939392.2646976
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "CyberStrikeAI, le framework IA qui accélère les opérations des cybercriminels",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberstrikeai-le-framework-ia-qui-accelere-les-operations-des-cybercriminels",
+  "t": 1797939392.2646976
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "OpenAI lance GPT-6.2 Cyber",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/openai-lance-gpt-6-2-cyber",
+  "t": 1797939392.2646976
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Meta déploie Muse Network pour faire collaborer les assistants IA entre eux",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/meta-deploie-muse-network-pour-faire-collaborer-les-assistants-ia-entre-eux",
+  "t": 1797939392.2646976
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Internet : les Seychelles visent un taux de pénétration supérieur à 95 % d’ici 2031 - AGENCE ECOFIN",
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRmZIcXZ2dE1NbXBEVkJfR2JTekNpejJlZGJiS3dYdjl2UUg0VXFyOVY2ck9uYkpWUTdwTzFGLWZGMnc2WEZsOWpCN0ZnLVRud0tIMTdyaklGS2tMUHhjSlpVUHdiVTluRi1PdnNlVk56am5uZ3RuUXFFd1FNMFZXejdGd1NIV3p1elRyQlFIZ3JIM0c5S2swOE9CVDZ4b3JMb0Zpel9qLV96eFVtNDlIX25FY05SR2pxeEZDUTdBdzdJR3NBNW00OGVsSDVnajh2aW12eVd0dUo?oc=5",
+  "t": 1797939392.2646976
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Togo : Engelvin, Teolis et Yas Togo décrochent un contrat numérique de 51,7 milliards FCFA - Capmad",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaHVUakRnSUJSLVQwNFgyd3VOWC1zcVc0OEFMeThDR01NQnFmTUF6WTdaMWJPWHhDN0hYcmlTdjNkM0pNdmtkRFZwTFdNdUdJS0F2c0tSNVNnejBBcGFMOVFCcGhNaFpmeEV6ZHl5c3h3Z1FtVFhael92SUhkUVpmd1BfX2hxZV9Kc1pEeXh3UWRfck9HWVdKVXhqeEIxMmFFZmlHYk5rYUw4b0N6dGpWU2xtYXVlcF8z?oc=5",
+  "t": 1797939392.2646976
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "La BERD signe sa première syndication télécoms en Afrique subsaharienne - Africtelegraph",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLXZpdTRRSXJNUC1udlZhZFlrY3VQUUtLZFY0QU1wVlJTb3ZKSkxfSzZ4dUZneEFJWEFPejBYQUY0eUFSM29QZXlUSDBtdV9EbWF2a2dqTU1CU0ZrTFFySHJUR0dlUlVVQThuUGs5RmFYeEpqc0d6RlZNS3dvckd5VHpma2ZOa0sxYWw0ZHVWTkh2WllRSWlOOTFXVXNyMVN3ZC00S0JINA?oc=5",
+  "t": 1797939392.2646976
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Mobile money sur un site web : le bouton « Payer » est la partie facile - Digital Business Africa",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSk9ldFFNRmFRVjRKLS1EX2xrczhtQllwZjQ3OE44RTlUdFNrb2F4emJzRDZFMTZ2U3NmLU92MWV2a1FqX2JLS09Td1JBQmppVmhOVEQ1bndmaV94TDVDTjIwU1V3YUd5MnFQRE10azFtREpsX0o5enJWekEwR3dZS1dmS2RFZlZtM0J6M012Z1Q1WS1sYzdibExuRjM0V01EeUJ3?oc=5",
+  "t": 1797939392.2646976
  }
 ]
