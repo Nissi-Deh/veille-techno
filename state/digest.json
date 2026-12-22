@@ -1,1 +1,184 @@
-[]
+[
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Multiples vulnérabilités dans le noyau Linux de Red Hat (11 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1735/",
+  "t": 1797963268.4822915
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (11 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1734/",
+  "t": 1797963268.4822915
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (11 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/",
+  "t": 1797963268.4822915
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Multiples vulnérabilités dans les produits Microsoft (11 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1732/",
+  "t": 1797963268.4822915
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Archetyp dark web marketplace admin gets nine years in prison",
+  "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+  "t": 1797963268.4822915
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+  "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+  "t": 1797963268.4822915
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+  "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+  "t": 1797963268.4822915
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+  "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+  "t": 1797963268.4822915
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+  "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+  "t": 1797963268.4822915
+ },
+ {
+  "cat": "IA",
+  "src": "OpenAI",
+  "title": "Opening an OpenAI Office in Canada",
+  "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+  "t": 1797963268.4822915
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+  "link": "https://sparcero.com/apis/eu-uk-exchanges/",
+  "t": 1797963268.4822915
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+  "link": "https://news.ycombinator.com/item?id=51004044",
+  "t": 1797963268.4822915
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Astra Refuses to Write Code",
+  "link": "https://news.ycombinator.com/item?id=51004152",
+  "t": 1797963268.4822915
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Bosch launches official heat pump APIs for local and remote access",
+  "link": "https://developer.bosch-homecomfortgroup.com/",
+  "t": 1797963268.4822915
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Linux on Apple Silicon M1-M6",
+  "link": "https://aurorasilicon.org/",
+  "t": 1797963268.4822915
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Endometriosis: A Cancer-Like Phenomenon",
+  "link": "https://www.intechopen.com/chapters/1241764",
+  "t": 1797963268.4822915
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+  "link": "https://mistral.ai/news/mistral-discovery/",
+  "t": 1797963268.4822915
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Box étend les capacités agentiques de Claude aux contenus d'entreprise",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/box-etend-les-capacites-agentiques-de-claude-aux-contenus-d-entreprise",
+  "t": 1797963268.4822915
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "SafePay revendique le vol de schémas techniques et de rapports de bugs d'Apple",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/safepay-revendique-le-vol-de-schemas-techniques-et-de-rapports-de-bugs-d-apple",
+  "t": 1797963268.4822915
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Agents IA : les entreprises face à une explosion des coûts difficile à maîtriser",
+  "link": "https://www.lemondeinformatique.fr/it-direction/agents-ia-les-entreprises-face-a-une-explosion-des-couts-difficile-a-maitriser",
+  "t": 1797963268.4822915
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "SAP veut racheter Pigment pour accélérer dans l'IA d'entreprise",
+  "link": "https://www.lemondeinformatique.fr/it-direction/sap-veut-racheter-pigment-pour-accelerer-dans-l-ia-d-entreprise",
+  "t": 1797963268.4822915
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Android, l'IA s'invite dans les logiciels malveillants, selon Zscaler",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/android-l-ia-s-invite-dans-les-logiciels-malveillants-selon-zscaler",
+  "t": 1797963268.4822915
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Pasqal va déployer un ordinateur quantique de 140 qubits au Vietnam",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/pasqal-va-deployer-un-ordinateur-quantique-de-140-qubits-au-vietnam",
+  "t": 1797963268.4822915
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Intel obtient des engagements d'achat de puces IA auprès des géants chinois",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/intel-obtient-des-engagements-d-achat-de-puces-ia-aupres-des-geants-chinois",
+  "t": 1797963268.4822915
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "ASML maintient sa montée en puissance industrielle malgré les restrictions américaines sur la Chine",
+  "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/asml-maintient-sa-montee-en-puissance-industrielle-malgre-les-restrictions-americaines-sur-la-chine",
+  "t": 1797963268.4822915
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Kenya : un nouvel acteur prépare son entrée sur un marché dominé par Safaricom - AGENCE ECOFIN",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOX2xfWkJMbG0wX2xfcjVLQmNwSWNjMGh0S0JUZXNfendhMjQxREhPaWtnajlsTmlFVVZRb0MyZ2pYWTlmYWFsTjJjRVVnUWdIeFB1SzJCMDNaQ2RDZndTV29CcGRCbnJfNkNMeTFubkFKVmt1cHpzMDdwNktqQXJtQzQxRVpqQlBIcW94YmwtM2ZxMEYyai1FM0tmYjRsMVRLOFJoRGxZd2V6NnFIMHpvOHZESlVOQ3o4R1ZtR2I2UG0wb0p5SzF2NjYwZTJPNm5OellHWg?oc=5",
+  "t": 1797963268.4822915
+ }
+]
