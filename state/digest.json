@@ -1,1 +1,163 @@
-[]
+[
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Multiples vulnérabilités dans Xen (14 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1737/",
+  "t": 1798046937.632149
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Multiples vulnérabilités dans les produits IBM (11 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1736/",
+  "t": 1798046937.632149
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+  "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+  "t": 1798046937.632149
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+  "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+  "t": 1798046937.632149
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Why Helpdesk Verification Has to Work Both Ways",
+  "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+  "t": 1798046937.632149
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+  "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+  "t": 1798046937.632149
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+  "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+  "t": 1798046937.632149
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+  "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+  "t": 1798046937.632149
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+  "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+  "t": 1798046937.632149
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+  "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+  "t": 1798046937.632149
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+  "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+  "t": 1798046937.632149
+ },
+ {
+  "cat": "IA",
+  "src": "OpenAI",
+  "title": "Animating worlds",
+  "link": "https://openai.com/index/animating-worlds",
+  "t": 1798046937.632149
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+  "link": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+  "t": 1798046937.632149
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Moonshot Kimi 3.2 Flash",
+  "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+  "t": 1798046937.632149
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Tell HN: Claude Is Stopping My Everything",
+  "link": "https://news.ycombinator.com/item?id=51019938",
+  "t": 1798046937.632149
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+  "link": "https://news.ycombinator.com/item?id=51020354",
+  "t": 1798046937.632149
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Undocumented Hacker News Features",
+  "link": "https://github.com/minimaxir/hacker-news-undocumented",
+  "t": 1798046937.632149
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+  "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+  "t": 1798046937.632149
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "En 2026, les datacenters IA redessinent la carte des câbles sous-marins",
+  "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/en-2026-les-datacenters-ia-redessinent-la-carte-des-cables-sous-marins",
+  "t": 1798046937.632149
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Nvidia prépare une direction collégiale en cas de départ de Jensen Huang",
+  "link": "https://www.lemondeinformatique.fr/it-direction/nvidia-prepare-une-direction-collegiale-en-cas-de-depart-de-jensen-huang",
+  "t": 1798046937.632149
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "ANTIC / cybersécurité CM",
+  "title": "Cybersécurité: Maroc Telecom acquiert Dataprotect - H24info",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR1NoaWJRb05UTUY3ZDY5TXlkSUlHUVMwU3VaUTlLbUROYktqSnZkZzZEQWlPWjVGNV9qZkQ0TEQ4UDNKRUFhVEd4c1F3WG54b0pvZkl3YlI0Zkp4WU1hMm9vUWFfZzk1a0FSUFVOUy1zcThhRVJIaURzZzFWM3Z6LTI5WQ?oc=5",
+  "t": 1798046937.632149
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Le Botswana réforme le partage des infrastructures télécoms pour favoriser la concurrence - AGENCE ECOFIN",
+  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQM2NqcVJrV1loVE12d0hHNkFJNGdEdk1rOF90Yk5RYU5ib2twQ3RaZU9NMGVKVkx5aVItcGctaUxBOFdVZW9PbGJJZWl5WG9MZHUxQ3dENkJxTmVJMVRrRnpXLTNiTU1VTklmU2JTVGhKUmRla25rQkI1dzRGUkVPc0gtZTlrUkFOZmFOdUJYY1BjTEtENVBnTkZORmhyZ1VteEF1WG1HcWt1aTZpQmtJcUV6N3JwRW15M1BNeHNVV2lHTUpLTDZaaTlobEJZNllyaldMeUVrY2pEWUwzY0tuZ250TllPZw?oc=5",
+  "t": 1798046937.632149
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Télécom Bénin : vers une fusion entre Moov Africa et l’opérateur télécoms national - AGENCE ECOFIN",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORkRYeno0RkMxSUdUUXNuT243Z2lIemo1TTRLYU5OTGRKbzlsd0xtRGh1UHlwb053eHphVjRSSlllbTQ0TjhwTXdGS3ZJN1hlaGlyc0lDSVpwN1M1OUQ1anR6aTFiaG9IWHFyZE9KdWw3QnBBZ29nSUs5UGljY1FfVjNMVGJ6MDd5R0VmNHh2LTdmRS1CenlKX0FnYUNYcEcxb0M2SUFNTldtT1RPZ0c0N0RjNVFvS0s3TmtwTzNpZTVmNFMzUG9DQnFqdlh1cVlwdnl2SVFNUmJYZw?oc=5",
+  "t": 1798046937.632149
+ }
+]
