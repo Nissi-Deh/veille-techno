@@ -285,5 +285,117 @@
   "title": "The Blood programming language",
   "link": "https://github.com/anomalyco/blood",
   "t": 1797995924.8993137
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+  "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+  "t": 1798021580.3542104
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+  "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+  "t": 1798021580.3542104
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+  "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+  "t": 1798021580.3542104
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Ask HN: Best book you read in 2026?",
+  "link": "https://news.ycombinator.com/item?id=51008021",
+  "t": 1798021580.3542104
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Google got Gemini back to the frontier",
+  "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+  "t": 1798021580.3542104
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+  "link": "https://mistral.ai/pricing/",
+  "t": 1798021580.3542104
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+  "link": "https://news.ycombinator.com/item?id=51016411",
+  "t": 1798021580.3542104
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Clint Eastwood has died",
+  "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+  "t": 1798021580.3542104
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "La 6G devra atteindre 36 Gbit/s et détecter des objets non connectés",
+  "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/la-6g-devra-atteindre-36-gbit-s-et-detecter-des-objets-non-connectes",
+  "t": 1798021580.3542104
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Anthropic peine à contrôler ses propres agents IA, selon une évaluation indépendante",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-peine-a-controler-ses-propres-agents-ia-selon-une-evaluation-independante",
+  "t": 1798021580.3542104
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Na-Young Choi (Microsoft France): « L'enjeu maintenant, c'est de faire rentrer l'IA dans les processus métiers »",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/na-young-choi-l-enjeu-maintenant-c-est-de-faire-rentrer-l-ia-dans-les-processus-metiers",
+  "t": 1798021580.3542104
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Bpifrance crée un laboratoire de recherche en IA appliquée aux métiers bancaires",
+  "link": "https://www.lemondeinformatique.fr/it-direction/bpifrance-cree-un-laboratoire-de-recherche-en-ia-appliquee-aux-metiers-bancaires",
+  "t": 1798021580.3542104
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Identité numérique européenne : le portefeuille EUDI attendu en France courant 2027",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/identite-numerique-europeenne-le-portefeuille-eudi-attendu-en-france-courant-2027",
+  "t": 1798021580.3542104
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "ElevenLabs lance ElevenAI, un assistant IA pour automatiser les comptes rendus de réunion",
+  "link": "https://www.lemondeinformatique.fr/applications-developpement/elevenlabs-lance-elevenai-un-assistant-ia-pour-automatiser-les-comptes-rendus-de-reunion",
+  "t": 1798021580.3542104
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "ANTIC / cybersécurité CM",
+  "title": "Bpost confirme que les données de carte d’identité de 292.000 Belges ont été illégalement exfiltrées - 7sur7.be",
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdFZMM29naHVJMjNrdWlMc3FIdU4wYXVCSHhWa2hJYVdJNThqb2F6cElseHVrdmpVN0VHM1FBS215N0xsUGdoeVpoMWM2QmVJN3BhZW8tLTBzQkgtdy1oWXh4Z0E3bFNKNXJfb0JBeWdMUEFMYXNQVWZpUThCV2taTjFrLU0yYVQ0LW1KdUdFdUxCaUQ0RHJ5QTc5dTZMajc3R2Z4Wlh4OHRGanVXWDZiZ04yV3RYLUJfM0hfZmtQbThEUUNkRTU3S1VNbldFRFZEcHUtQWJ3?oc=5",
+  "t": 1798021580.3542104
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Maroc | Numérique : le rachat de Dataprotect ouvre de nouveaux marchés à Maroc Telecom - Afrimag",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1fa1JLSjN2RFI0RnJZLTZkSjJ3eGdjWkZkcmZJcGNFcE9taXVSSW9DenpvbU81bW9PaWZxeUxJT1lQRFlhNFhXYnF6YV9ia0FIZGVmN2xoVG85amd4NkJBZDJNLUpTbmQ2aldzREoxUGRGV2d2by1B?oc=5",
+  "t": 1798021580.3542104
  }
 ]
