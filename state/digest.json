@@ -1,1 +1,135 @@
-[]
+[
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Vulnérabilité dans GitLab (15 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738/",
+  "t": 1798129543.5301077
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "MongoDB warns of critical flaw enabling admin password resets",
+  "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+  "t": 1798129543.5301077
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+  "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+  "t": 1798129543.5301077
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+  "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+  "t": 1798129543.5301077
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+  "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+  "t": 1798129543.5301077
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+  "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+  "t": 1798129543.5301077
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+  "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+  "t": 1798129543.5301077
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+  "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+  "t": 1798129543.5301077
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+  "link": "https://www.fermionresearch.com/research/neutrino-2/",
+  "t": 1798129543.5301077
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+  "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+  "t": 1798129543.5301077
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+  "link": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+  "t": 1798129543.5301077
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Meta Glasses Banned in the Netherlands",
+  "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+  "t": 1798129543.5301077
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Anthropic précise quelles données les entreprises peuvent extraire de Claude",
+  "link": "https://www.lemondeinformatique.fr/it-direction/anthropic-precise-quelles-donnees-les-entreprises-peuvent-extraire-de-claude",
+  "t": 1798129543.5301077
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "OpenAI va reprendre les tests de son modèle IA dont les agents avaient planifié un mariage",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/openai-va-reprendre-les-tests-de-son-modele-ia-dont-les-agents-avaient-planifie-un-mariage",
+  "t": 1798129543.5301077
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Huit façons d’apprendre avec l’IA au travail",
+  "link": "https://www.lemondeinformatique.fr/it-direction/huit-facons-d-apprendre-avec-l-ia-au-travail",
+  "t": 1798129543.5301077
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Cohere finalise sa fusion avec l'allemand Aleph Alpha",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/cohere-finalise-sa-fusion-avec-l-allemand-aleph-alpha",
+  "t": 1798129543.5301077
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "OpenAI met fin au support de ChatGPT et Codex sur les Mac Intel",
+  "link": "https://www.lemondeinformatique.fr/applications-developpement/openai-met-fin-au-support-de-chatgpt-et-codex-sur-les-mac-intel",
+  "t": 1798129543.5301077
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Sam Altman propose une agence fédérale pour limiter les capacités des IA les plus avancées",
+  "link": "https://www.lemondeinformatique.fr/it-direction/sam-altman-propose-une-agence-federale-pour-limiter-les-capacites-des-ia-les-plus-avancees",
+  "t": 1798129543.5301077
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "La justice néerlandaise ordonne à Meta de suspendre la vente de ses lunettes connectées",
+  "link": "https://www.lemondeinformatique.fr/it-direction/la-justice-neerlandaise-ordonne-a-meta-de-suspendre-la-vente-de-ses-lunettes-connectees",
+  "t": 1798129543.5301077
+ }
+]
