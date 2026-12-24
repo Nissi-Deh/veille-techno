@@ -208,5 +208,75 @@
   "title": "Cameroun : un cadre du MRC propose le boycott des scrutins de 2027 - Dosya Haber",
   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0hrNEVvRVpjTlB5UnZDa1VVMVNRd24yeDlXa3JOTzQ1ZG8weFNaZnp5dWZTWXA3NGRiSWh4cGFjS1RUWDNuaHNOMWNsc3ktR1YzRUlrSVNMZ2xnVTVmUDg3eUR5c2tLQ2hKYUxlSUFtejV2cEtBdFRpVlhWTmtYUUEwN042bUo2Q3hrUHlGX3YtUkV1RFV0a2tsZHJtdDZmUlhKQWlNTzgzc1U?oc=5",
   "t": 1798063460.2743342
+ },
+ {
+  "cat": "IA",
+  "src": "OpenAI",
+  "title": "A Sonnet for Another Machine",
+  "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+  "t": 1798079201.9211094
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "We are entering the software singularity",
+  "link": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+  "t": 1798079201.9211094
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+  "link": "https://github.com/erfanzar/inferrex",
+  "t": 1798079201.9211094
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Beating optimized CUDA with ordinary Rust",
+  "link": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+  "t": 1798079201.9211094
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+  "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+  "t": 1798079201.9211094
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+  "link": "https://news.ycombinator.com/item?id=51027707",
+  "t": 1798079201.9211094
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "ANTIC / cybersécurité CM",
+  "title": "Cancer : le déremboursement du Zoladex provoque la colère des patients - Dosya Haber",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWFJsY2JhV044bnhfVzBpd0tseWFTc3B3bmNqU05pc00tY2VweTg1bzBkVzJQeXBzclVrWW5yaTVFRDk3OGozMW9BalJGTXN0WFVBenBmNG1xNGFpOTVlejNtSHAyZGJ5ZWV4WE9Cc1B4clcwMGZpZ3NLbTJNeWtQRFVQZW83TVJFZzVVTHFQcEVSRzV4Mm80THNxWjBIeFpjQ25zRWVVaTVnWXFwSlBfbg?oc=5",
+  "t": 1798079201.9211094
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "ANTIC / cybersécurité CM",
+  "title": "La patronne de De Lijn va contester son licenciement en justice - 7sur7.be",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbVFaSkhaRU8yUUFkUmI2VVg0aUVUWWNTYkZJU1ZFNHlUdUljXzhkcUJqOUU4OFFRUGo1VWwyRWlXLWxjNzNSQjRqZWctOGZ1d2xELXNKOEd5NVRBV2MyM2NJZUtXVXdjRDlDbHF2NFNoYmFKWkJwdVFWZXNFMllkRzA5bHQ5UG9hUHBxMmpOcXg5VE92Tkx1c2pNUmZOU2xPQTByZDBR?oc=5",
+  "t": 1798079201.9211094
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "ANTIC / cybersécurité CM",
+  "title": "Scène de chaos à l’ambassade du Cameroun à Forest: que s’est-il passé? - 7sur7.be",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd3Jodm0wbnd2X3ctM2dmaHQ1X3JSdWc2cXA2ZVF1R1ExYjRSd2pyT2RlTzdRTzZ2VWZVa1laODBTQUtRVnhEWWFFUUJqR0U4ZUdwNVpBTFhMWU44Q28zU1dqeUNzOFhjWGUxZTFRLV9OWC02TnYtYUV5YVRpM3FrbVRhVDJsdkw4STU3UktzbkFnbS1NMDhaakJPb2Nmd2JTSm1BOXFzZU9rZw?oc=5",
+  "t": 1798079201.9211094
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "ANTIC / cybersécurité CM",
+  "title": "Pairi Daiza accueille désormais la plus grande espèce de caméléon au monde - 7sur7.be",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMTYzN0NiT2kxdjJoa0RrcjFjR0RJdkZsLURpUmc3d3dzbmdsZ2NfeEpsU1c3NWJTeV9kYzF2UXhxZWY1VmIwdGI0MDlTZjlfVWI4X3IzbkdjRVhwdnJiYjVBQzA3RnltWmR6U3V2cS0zYUFDcEU1MWxNR20wZC01dUxaMkFXQ2c3ZFQ1S3M2ZTJPUUtIdThqY0tET2NDeEp0NGg5b2dsaWZnRXdUcm1vaDh6SXY?oc=5",
+  "t": 1798079201.9211094
  }
 ]
