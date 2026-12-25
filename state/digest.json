@@ -47,5 +47,40 @@
   "title": "Opus disagreed with my decisions changed my project and lied about it",
   "link": "https://twitter.com/ky__zo/status/2136193907243286847",
   "t": 1798212582.9364731
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+  "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+  "t": 1798231611.9841504
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+  "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+  "t": 1798231611.9841504
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+  "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+  "t": 1798231611.9841504
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "The Grug Brained Developer (2022)",
+  "link": "https://grugbrain.dev/",
+  "t": 1798231611.9841504
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Found a backdoor on my NixOS laptop",
+  "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+  "t": 1798231611.9841504
  }
 ]
