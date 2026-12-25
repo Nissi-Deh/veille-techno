@@ -1,1 +1,51 @@
-[]
+[
+ {
+  "cat": "Pannes",
+  "src": "Outlook/M365 (Hacker News)",
+  "title": "Microsoft Rebuilt Windows 11 Photos Gallery as a 600MB WebView2 App",
+  "link": "https://www.windowslatest.com/2026/12/24/microsoft-used-claude-to-rebuild-a-built-in-windows-11-app-as-a-web-app-not-native-winui-and-part-of-its-code-is-called-vibephotos/",
+  "t": 1798212582.9364731
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+  "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+  "t": 1798212582.9364731
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+  "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+  "t": 1798212582.9364731
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+  "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+  "t": 1798212582.9364731
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "The hard problem of consciousness doesn't correlate with anything",
+  "link": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+  "t": 1798212582.9364731
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "A full 0-click AirDrop chain from a TLS bug",
+  "link": "https://calif.io/research/airdrop",
+  "t": 1798212582.9364731
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Opus disagreed with my decisions changed my project and lied about it",
+  "link": "https://twitter.com/ky__zo/status/2136193907243286847",
+  "t": 1798212582.9364731
+ }
+]
