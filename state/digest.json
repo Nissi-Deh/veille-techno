@@ -82,5 +82,19 @@
   "title": "Found a backdoor on my NixOS laptop",
   "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
   "t": 1798231611.9841504
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+  "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+  "t": 1798245623.1837356
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Freenet 1.0",
+  "link": "https://freenet.org/about/news/freenet-1-0/",
+  "t": 1798245623.1837356
  }
 ]
