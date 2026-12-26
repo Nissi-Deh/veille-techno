@@ -1,1 +1,30 @@
-[]
+[
+ {
+  "cat": "Pannes",
+  "src": "Outlook/M365 (Hacker News)",
+  "title": "Show HN: A fast TUI for managing Azure Key Vault secrets written in Rust",
+  "link": "https://github.com/jkoessle/akv-tui-rs",
+  "t": 1798292607.2004335
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+  "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+  "t": 1798292607.2004335
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+  "link": "https://news.ycombinator.com/item?id=51050528",
+  "t": 1798292607.2004335
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "End of an Era",
+  "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+  "t": 1798292607.2004335
+ }
+]
