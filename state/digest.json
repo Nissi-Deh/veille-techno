@@ -138,5 +138,103 @@
   "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
   "link": "https://tinyapps.org/",
   "t": 1798424906.9898984
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+  "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+  "t": 1798452626.921325
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+  "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+  "t": 1798452626.921325
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+  "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+  "t": 1798452626.921325
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+  "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+  "t": 1798452626.921325
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+  "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+  "t": 1798452626.921325
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+  "link": "https://twitter.com/nicodalporto/status/2137242152950452287",
+  "t": 1798452626.921325
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "M4 Max on Linux: up to 2.8× the battery life",
+  "link": "https://axxzywastaken.github.io/aurora-feed/",
+  "t": 1798452626.921325
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+  "link": "https://twitter.com/addyosmani/status/2137276318526148657",
+  "t": 1798452626.921325
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Writing Leads to Thinking",
+  "link": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+  "t": 1798452626.921325
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "I'm Exhausted",
+  "link": "https://news.ycombinator.com/item?id=51083345",
+  "t": 1798452626.921325
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "ANTIC / cybersécurité CM",
+  "title": "Kate Middleton remarquée pour un geste discret lors de Noël - Dosya Haber",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMndKMlpXQU1mSWUwb2JHTnVGbGU5TnlQZXZUTEI0TUZPOTJiTmZfZDlzWDRuQTFTNFdBVU42UDBuRGpnMm5FTm9IOXlaRjRRdTdLYU1mbUliWDJ1WFJlLWN6LWxxNVNtd1U5cUxKbGs2U1dDR1FSUWZSTmVSdllERGtPbDRfVVdZdjE1cHFrbVVLaHlDYS1CVkM3elBNUXBqc2JrOQ?oc=5",
+  "t": 1798452626.921325
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "ANTIC / cybersécurité CM",
+  "title": "Fléchettes : le nine-darter historique de Schindler au Mondial - Dosya Haber",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd3VRTGlwNVRmVTRadXdNNUNxbF83WHl6TFlTeTExUG5Jb2ZYcUsxcElGQi1kWDNpWTVMUVIwWGo3d1hmQ3E5MnA5UkpEeFZXVkRoYVJ3QjJWbWlNTk9WYlZKSXZQcy1NbEFjVmVrMUtXN2JSX0NIa3o3bDktZktyOWJILWNaUnU5VGo3RlJFdUx2X3ppbTMzZ0lCM3NRTTQ4el9PZVpR?oc=5",
+  "t": 1798452626.921325
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "ANTIC / cybersécurité CM",
+  "title": "Cameroun : 21 morts dans une bousculade avant un concert de Tiakola - Dosya Haber",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObi1yMk5qUnpEdEJwbUNnUmVSd1Q5SFUyWE1xNkx6cWg1Mnd3dDNqZHlhMmFYcHJWYnlYQ1hxQV9xRE1xd3VGR2NHTGFNeWg0UDZqcVhFaGdmSVdvN3U3ekswSWcxUzFxT2xkRHpWUmZiWlpaWnREWUtQVFNVYlVfbVRDandWdmpqSmhIMEpPUVgzU0Y1dXZaNHU5eGdxZ0JieXJPNXJtR1FRYk1v?oc=5",
+  "t": 1798452626.921325
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "ANTIC / cybersécurité CM",
+  "title": "Revue de presse du 28 novembre 2026 - allAfrica.fr",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4bjZMbl9HM0VQbUlFYzd2NjdtMFJTbG5TMktXRG9OUHg0dnZvTW5XSzVtZlJFMDlCVVl5TEpiNVlLSkhaV2Q3dTFQaTg0TUozVEFCbmMtREh1cE9JUEk5YW0yM2V3eGlyV3JUM3VCWQ?oc=5",
+  "t": 1798452626.921325
  }
 ]
