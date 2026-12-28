@@ -1,1 +1,226 @@
-[]
+[
+ {
+  "cat": "Cybersécurité",
+  "src": "CISA KEV",
+  "title": "CVE-2026-155261 : Rocket Software Rocket Terminal Emulator, Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+  "t": 1798490847.3269572
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CISA KEV",
+  "title": "CVE-2026-139968 : Six Apart Movable Type, Six Apart Movable Type Code Injection Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+  "t": 1798490847.3269572
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CISA KEV",
+  "title": "CVE-2026-152654 : SonicWall SMA1000 Appliances, SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+  "t": 1798490847.3269572
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Vulnérabilité dans Drupal (17 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1741/",
+  "t": 1798490847.3269572
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Compromission de l'environnement de développement Redis (16 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1740/",
+  "t": 1798490847.3269572
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Vulnérabilité dans Oracle Database Server (Oracle24Shell) (16 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739/",
+  "t": 1798490847.3269572
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Academic publishing giant Springer Nature hit by cyberattack",
+  "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+  "t": 1798490847.3269572
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Microsoft Teams now lets admins block custom file extensions",
+  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+  "t": 1798490847.3269572
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Microsoft to disable Exchange Online basic auth by default in January",
+  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+  "t": 1798490847.3269572
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Anthropic removes Claude app system scanner after privacy backlash",
+  "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+  "t": 1798490847.3269572
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Mistral AI discloses breach, asks users to rotate credentials",
+  "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+  "t": 1798490847.3269572
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+  "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+  "t": 1798490847.3269572
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+  "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+  "t": 1798490847.3269572
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+  "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+  "t": 1798490847.3269572
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+  "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+  "t": 1798490847.3269572
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+  "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+  "t": 1798490847.3269572
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+  "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+  "t": 1798490847.3269572
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "US launches airstrikes on Cuba",
+  "link": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+  "t": 1798490847.3269572
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Anthropic is stealing researchers' work and banning their accounts?",
+  "link": "https://twitter.com/centendwiz/status/2137249654743941211",
+  "t": 1798490847.3269572
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "OpenSSH 10.7",
+  "link": "https://www.openssh.org/releasenotes.html",
+  "t": 1798490847.3269572
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Claymation with Three.js",
+  "link": "https://github.com/fournarin/claymation",
+  "t": 1798490847.3269572
+ },
+ {
+  "cat": "IT général",
+  "src": "Ars Technica",
+  "title": "2026 was the year that AI changed security forever",
+  "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+  "t": 1798490847.3269572
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Semi-conducteurs : Donald Trump s'apprête à renforcer les restrictions américaines sur les exportations de puces vers la Chine",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/semi-conducteurs-donald-trump-s-apprete-a-renforcer-les-restrictions-americaines-sur-les-exportations-de-puces-vers-la-chine",
+  "t": 1798490847.3269572
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Cyberattaques de Noël : les accès aux SI et les prestataires en première ligne",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-de-noel-les-acces-aux-si-et-les-prestataires-en-premiere-ligne",
+  "t": 1798490847.3269572
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "WhatsApp renforce son chiffrement avec une protection contre les futures attaques quantiques",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/whatsapp-renforce-son-chiffrement-avec-une-protection-contre-les-futures-attaques-quantiques",
+  "t": 1798490847.3269572
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "PaperCut NG et MF : des attaques assistées par IA exploitent plusieurs failles",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/papercut-ng-et-mf-des-attaques-assistees-par-ia-exploitent-plusieurs-failles",
+  "t": 1798490847.3269572
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "XEFI visé par le groupe de hackers WASP, qui menace de publier des données",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/xefi-vise-par-le-groupe-de-hackers-wasp-qui-menace-de-publier-des-donnees",
+  "t": 1798490847.3269572
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "ANTIC / cybersécurité CM",
+  "title": "Cameroun : Une bousculade avant un concert d'un rappeur français fait 21 morts et 31 blessés - هبة بريس",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWdmJYcHRXTE52NDBUeVRWTW5HR2N0NFg2QkFjMy1HRVhOcmh3NjZKOHBjR1hLcnh5Q0lHVW1IeW5vLXBjZmlta2cxNEhKQkJfS3c?oc=5",
+  "t": 1798490847.3269572
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "ANTIC / cybersécurité CM",
+  "title": "CAMEROUN : 16 CAS DE CHOLÉRA SIGNALÉS DANS LA RÉGION DU NORD, AUCUN MALADE VACCINÉ - Season Media",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMWZGOHJ2cjN4bUg5VHRoX0k1ZzVWVV9Tclp2WHVYMGtjUXJmS1lCcXFHdHltVlJTRm9oTko2cnBwNWpiUWJLY3kwMHZfMzJ0aWUzZnpFNlQtX1BaRTB3UU92SEV2YklMSHJObVg5U3c2VUtQM1liMkJ5RmtsX29BT3lGRVV5UUtBRW55TVU0bkVzb2Jtc3ZRRjJfV2N4UkZMc1VmVjNYVQ?oc=5",
+  "t": 1798490847.3269572
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "ANTIC / cybersécurité CM",
+  "title": "Tchad : Haliki Choua Mahamat accélère la cadence du désenclavement numérique - Digital Business Africa",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYkVzdllMd3JtcFJjRkxYZ3dHMFhYcXVXMzJvalY2NVMyQlZ4VkEycmtkZnZqX0ZLWTliUDlYT3NER2MwX3BFb3ZaS3ZRU2hWSkV3TzVHREhGbWRFRXBBdE04ZUxpNFBCSVdxZUhNSW1ubUd2Wktvbk1pQzRuYUlJTjFyWTZvMy15RkNDenZNaFFJNl9JNkUzY1RCemxjUDZoeUZjYVdPTm5HNTNtTXB3?oc=5",
+  "t": 1798490847.3269572
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "ANTIC / cybersécurité CM",
+  "title": "Cyberattaque contre la BOAD : un avertissement pour la future BCID-AES à Bamako ? - Mali 24",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSk1HendoYW1McXlUMXRtV1plYWdhNkdHT2FaMmhzcFI1TnVaV3k2dURzZTVuR0hweVVNNmRsemtSYkhISHBpTXB6MjdoMFVZUGYwcElGYlZzUVkwQlVBbHFpYnRIRmk5aUZSWU12Uk03bXZvMGptbWY0VEZkbVdOZlV6ODRKbHVjOUQ2TVRRRDF5TXIySkRYRzhaWXc1UWM?oc=5",
+  "t": 1798490847.3269572
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Tchad : Haliki Choua Mahamat accélère la cadence du désenclavement numérique - Digital Business Africa",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYkVzdllMd3JtcFJjRkxYZ3dHMFhYcXVXMzJvalY2NVMyQlZ4VkEycmtkZnZqX0ZLWTliUDlYT3NER2MwX3BFb3ZaS3ZRU2hWSkV3TzVHREhGbWRFRXBBdE04ZUxpNFBCSVdxZUhNSW1ubUd2Wktvbk1pQzRuYUlJTjFyWTZvMy15RkNDenZNaFFJNl9JNkUzY1RCemxjUDZoeUZjYVdPTm5HNTNtTXB3?oc=5",
+  "t": 1798490847.3269572
+ }
+]
