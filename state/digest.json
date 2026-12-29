@@ -208,5 +208,40 @@
   "title": "Côté d’Ivoire : Guelpétchin Ouattara, la sentinelle étoilée du cyberespace décoré dans l'Ordre du Mérite des Postes et Télécoms - Digital Business Africa",
   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMF9YWFhnZXI4cUhlZndJaVJmR3huTVQ1anFvNmczRlI3dTNTZXo0SFhzR2JjMXY4dkl3NE9iZ0NiVS1saWU4MEpxejZoSzVGbFVYUDJWSzEzanZOVTlybG5oa1B4Qm1lXzVJd01xOGRzT0RuUndURDVabTN1Tm42U0pqa3h0Zk1sbVdGZGdqMExjNUZIUWRWbWtzazJHUFJwaGp2Z3Q2QVJQNWNZVWNpODBBNlFEWU9lM0ZSTGRjaFU5OXZvNXNmRGtGdFNHT01TMHhIUjJGbkZrbkpUejlPb3RTR0taNjFrUUFmSmNIWQ?oc=5",
   "t": 1798570266.1998475
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "Krebs on Security",
+  "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+  "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+  "t": 1798588653.4101424
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "1700 rave tapes uploaded to the Internet Archive",
+  "link": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+  "t": 1798588653.4101424
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+  "link": "https://github.com/simeronAI/marlin",
+  "t": 1798588653.4101424
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Europe's Electricity, Live",
+  "link": "https://380kv.eu/",
+  "t": 1798588653.4101424
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "A 26-year-old glibc bug that gives you root without a password",
+  "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
+  "t": 1798588653.4101424
  }
 ]
