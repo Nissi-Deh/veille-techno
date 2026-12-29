@@ -278,5 +278,180 @@
   "title": "Fraude – Anthropic Wall of Shame",
   "link": "https://edison-land.github.io/fraude/?lang=en",
   "t": 1798514179.9627807
+ },
+ {
+  "cat": "Pannes",
+  "src": "Outlook/M365 (Hacker News)",
+  "title": "Microsoft CEO admits he's not convinced AI is improving people's lives",
+  "link": "https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off",
+  "t": 1798542805.7392066
+ },
+ {
+  "cat": "Pannes",
+  "src": "Outlook/M365 (Hacker News)",
+  "title": "Microsoft Windows 10 or 11 on the desktop? What a shitshow",
+  "link": "https://unixdigest.com/articles/microsoft-windows-10-or-11-on-the-desktop-what-a-shitshow.html",
+  "t": 1798542805.7392066
+ },
+ {
+  "cat": "Pannes",
+  "src": "Outlook/M365 (Hacker News)",
+  "title": "Ask HN: Which Microsoft product is the hardest to replace?",
+  "link": "https://news.ycombinator.com/item?id=51091609",
+  "t": 1798542805.7392066
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Citrix discloses breach, urges customers to rotate credentials",
+  "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+  "t": 1798542805.7392066
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+  "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+  "t": 1798542805.7392066
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Microsoft Defender fails to block malicious sites on iPhones",
+  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+  "t": 1798542805.7392066
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+  "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+  "t": 1798542805.7392066
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+  "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+  "t": 1798542805.7392066
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+  "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+  "t": 1798542805.7392066
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+  "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+  "t": 1798542805.7392066
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+  "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+  "t": 1798542805.7392066
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+  "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+  "t": 1798542805.7392066
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Removing a fraud prevention test from Claude",
+  "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+  "t": 1798542805.7392066
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "OpenRouter for Uncensored Models",
+  "link": "https://openuncensored.com",
+  "t": 1798542805.7392066
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Satya Nadella appelle à traiter les agents IA comme des risques internes",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/satya-nadella-appelle-a-traiter-les-agents-ia-comme-des-risques-internes",
+  "t": 1798542805.7392066
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Google renforce les garde-fous de Gemini face aux risques liés à la cryptographie",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-renforce-les-garde-fous-de-gemini-face-aux-risques-lies-a-la-cryptographie",
+  "t": 1798542805.7392066
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Avec Codex Cloud, OpenAI permet de prototyper des applications iOS sans Xcode",
+  "link": "https://www.lemondeinformatique.fr/applications-developpement/avec-codex-cloud-openai-permet-de-prototyper-des-applications-ios-sans-xcode",
+  "t": 1798542805.7392066
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "ANTIC / cybersécurité CM",
+  "title": "Cameroun : En 2027, les paiements électroniques encouragés et les achats en espèces dès 100 000 FCFA taxés à 1 - Digital Business Africa",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMGQwSmg5SDNyXy1yRENSTU1SU1JCZEdEWkxKUEpka0V3SzU1TlJRWmFzZ3ZpQmRJQ1psZGo4ai1HUXlLdkhUUUxIYVRHdGx3VFNYZ3BqNFdyOXRFLVp0WjhINjQxSW9XcHBWOE54b3U2SGl5WjV6YkVXZVlGaU5nSnJuZFRYMFhPM1RBeWF2TE56VXRCVlVHSERQOVMtaTZwVnZ3N29LQVpKZXVPdjZuUXZFcGt3VEszZ0hPUkFpcXR6eTFSZWM1N0JHektLOW5lUS1mdGd4UDlyb0k?oc=5",
+  "t": 1798542805.7392066
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "ANTIC / cybersécurité CM",
+  "title": "Cameroun - Internet et téléphonie mobile : la hausse des taxes - Digital Business Africa",
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOVRsRWg0UkRLUlJHbVFJZVJVRGNCcmJsak1JUnFxdDFobTh6eEtaUFgwdkIyNUJvM3NkZHk5NFVWcFNteUhaY2JaNUlrMjQ3Xzh6Y3hMSlMzOWlMLXo4SUNwY0gyM0MxZTZpN2tBZWVwRzRmeEVKaGh1eHA4d1pjZWZwN3BUWGdwbzlncGtyWU85YlV6SVNBQVAxcXQ5LXVWWGxiVmJPbmg4NG1nZ0NMcFZNWjIxU3JnR05laGJiQmJkci0xTlJNQ21WZm5kNzJjWG1ZT0xILS1Bb3hkWWkw?oc=5",
+  "t": 1798542805.7392066
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "ANTIC / cybersécurité CM",
+  "title": "Aéroport de Nice : quelles données des clients ont pu être exposées ? - Mediaterranee",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObmJBdTgxMzh4YTNtYWJBbFRrdm9SRTYyQi1rdF8xYXBLRjJkWm1uOWx2LWxObUs0VHN1NGpWenRBUzI2anZYMXZjSlMxaVZWRHZzSGtyekwwX3pjdWZQMVloOUVBQW9KSWJaTE9tdk5ybHJRaGxyR0liWVZlT1hOeXZpYllfTGxrN3BlT24tam9hN1pXRnFxc3YybjRhcFlIRUF5Q2VFZU5JOGxW?oc=5",
+  "t": 1798542805.7392066
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "ANTIC / cybersécurité CM",
+  "title": "Nigéria : 15 opérateurs réunis pour soutenir la migration des données de paiement imposée par la CBN - Digital Business Africa",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaTVNWjNjMDJmbUFiUkk2UFNENjF0VDh5MGpDZG5pWFhldDBtRzRkLVNLUlRZaGE4OHBmdkctNkpBakY3cEVYZzZxMUNmdEtVNGNrU2FWQ2NzVk5sTkRqb0sxckJZWFFfdS15RUhOaHZoNkFpc1BVbDhQby1UZjcwM0FYZ0JNYUZOQ0NQNmFEUW81bDB3Rkw1c2lzdmUxMnRwUGE0UGFpLUtSVlhwbjVscU5MYUkwTG9HdU5CX2ZKSDhXR1BZTUdoNkJmY0hfMkk?oc=5",
+  "t": 1798542805.7392066
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Sénégal : une offre de 24 Go à 3 000 FCFA vaut à Sonatel une sanction de 3,77 milliards de F.CFA - Digital Business Africa",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc2dFV09RbGJ5YlBGTlFPS2EzbEVQUXFHajBmcFpOV0JFN2cxN0ZZTnNFYnl5bXBfaFhFYUVFM2VReVA0MWNMUjlCMzF4am1ERU92dzBQc0tBeTZ4UzA1ck11MmxXVUQtTVdqZzh3M25zSklLM080LXFLSm1CNFV5TU40dU9Sdmg1SzVwQnpsSWZ6SFByc1pnUE9Ca2Z1V2tjR2VwME1kcGNVVGFGYzZsMmFVN05jVGs1Zks0RG1CcTQyX1FXMXZSag?oc=5",
+  "t": 1798542805.7392066
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Cameroun : En 2027, les paiements électroniques encouragés et les achats en espèces dès 100 000 FCFA taxés à 1 - Digital Business Africa",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMGQwSmg5SDNyXy1yRENSTU1SU1JCZEdEWkxKUEpka0V3SzU1TlJRWmFzZ3ZpQmRJQ1psZGo4ai1HUXlLdkhUUUxIYVRHdGx3VFNYZ3BqNFdyOXRFLVp0WjhINjQxSW9XcHBWOE54b3U2SGl5WjV6YkVXZVlGaU5nSnJuZFRYMFhPM1RBeWF2TE56VXRCVlVHSERQOVMtaTZwVnZ3N29LQVpKZXVPdjZuUXZFcGt3VEszZ0hPUkFpcXR6eTFSZWM1N0JHektLOW5lUS1mdGd4UDlyb0k?oc=5",
+  "t": 1798542805.7392066
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Nigéria : 15 opérateurs réunis pour soutenir la migration des données de paiement imposée par la CBN - Digital Business Africa",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaTVNWjNjMDJmbUFiUkk2UFNENjF0VDh5MGpDZG5pWFhldDBtRzRkLVNLUlRZaGE4OHBmdkctNkpBakY3cEVYZzZxMUNmdEtVNGNrU2FWQ2NzVk5sTkRqb0sxckJZWFFfdS15RUhOaHZoNkFpc1BVbDhQby1UZjcwM0FYZ0JNYUZOQ0NQNmFEUW81bDB3Rkw1c2lzdmUxMnRwUGE0UGFpLUtSVlhwbjVscU5MYUkwTG9HdU5CX2ZKSDhXR1BZTUdoNkJmY0hfMkk?oc=5",
+  "t": 1798542805.7392066
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Cameroun - Internet et téléphonie mobile : la hausse des taxes - Digital Business Africa",
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOVRsRWg0UkRLUlJHbVFJZVJVRGNCcmJsak1JUnFxdDFobTh6eEtaUFgwdkIyNUJvM3NkZHk5NFVWcFNteUhaY2JaNUlrMjQ3Xzh6Y3hMSlMzOWlMLXo4SUNwY0gyM0MxZTZpN2tBZWVwRzRmeEVKaGh1eHA4d1pjZWZwN3BUWGdwbzlncGtyWU85YlV6SVNBQVAxcXQ5LXVWWGxiVmJPbmg4NG1nZ0NMcFZNWjIxU3JnR05laGJiQmJkci0xTlJNQ21WZm5kNzJjWG1ZT0xILS1Bb3hkWWkw?oc=5",
+  "t": 1798542805.7392066
  }
 ]
