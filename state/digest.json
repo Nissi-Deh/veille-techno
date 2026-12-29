@@ -1,1 +1,212 @@
-[]
+[
+ {
+  "cat": "Cybersécurité",
+  "src": "CISA KEV",
+  "title": "CVE-2026-161211 : Validator Nu.Validator, Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+  "t": 1798570266.1998475
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Red Hat takes Ansible Galaxy offline following security breach",
+  "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+  "t": 1798570266.1998475
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Hidden Claude Code data collector used on less than 10% of users",
+  "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+  "t": 1798570266.1998475
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+  "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+  "t": 1798570266.1998475
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Wyoming declares state of emergency after flood of cyberattacks",
+  "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+  "t": 1798570266.1998475
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+  "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+  "t": 1798570266.1998475
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "A Defensive Framework to Mitigate Agentic Attacks",
+  "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+  "t": 1798570266.1998475
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+  "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+  "t": 1798570266.1998475
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+  "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+  "t": 1798570266.1998475
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+  "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+  "t": 1798570266.1998475
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+  "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+  "t": 1798570266.1998475
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+  "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+  "t": 1798570266.1998475
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "The recovery of the Morris Worm's original source code, after 38 years",
+  "link": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+  "t": 1798570266.1998475
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Humane",
+  "link": "https://www.yanirnulman.com/humane",
+  "t": 1798570266.1998475
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Anthropic removes Claude feature that silently scanned your devices",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+  "t": 1798570266.1998475
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+  "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+  "t": 1798570266.1998475
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+  "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+  "t": 1798570266.1998475
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+  "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
+  "t": 1798570266.1998475
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Anthropic désactive un outil de surveillance caché dansClaude Desktop après sa découverte par des développeurs",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-desactive-un-outil-de-surveillance-cache-dansclaude-desktop-apres-sa-decouverte-par-des-developpeurs",
+  "t": 1798570266.1998475
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Jeanne Heuré (Capgemini Invent) : « La remédiation devient l'axe majeur de la cybersécurité »",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/jeanne-heure-capgemini-invent-la-remediation-devient-l-axe-majeur-de-la-cybersecurite",
+  "t": 1798570266.1998475
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Tokens IA : comment McKinsey tente de maîtriser ses coûts",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/tokens-ia-comment-mckinsey-tente-de-maitriser-ses-couts",
+  "t": 1798570266.1998475
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Cybersécurité : comment les RSSI s'organisent face à l'accélération des attaques par IA",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-comment-les-rssi-s-organisent-face-a-l-acceleration-des-attaques-par-ia",
+  "t": 1798570266.1998475
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Red Hat met Ansible Galaxy hors ligne après la compromission du registre",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/red-hat-met-ansible-galaxy-hors-ligne-apres-la-compromission-du-registre",
+  "t": 1798570266.1998475
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Cyberattaques : Bercy et la Grande Loge de France victimes de vols de données",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-bercy-et-la-grande-loge-de-francevictimes-de-vols-de-donnees",
+  "t": 1798570266.1998475
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Reflection AI fait tourner Beam 1.0 sur quatre GPU Nvidia B300",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/reflection-ai-fait-tourner-beam-1-0-sur-quatre-gpu-nvidia-b300",
+  "t": 1798570266.1998475
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Collecte de données dans Claude : Anthropic confirme une expérimentation sur iOS et Android",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/collecte-de-donnees-dans-claude-anthropic-confirme-une-experimentation-sur-ios-et-android",
+  "t": 1798570266.1998475
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Google confirme le vol de code de deux modèles Gemini 4",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-confirme-le-vol-de-code-de-deux-modeles-gemini-4",
+  "t": 1798570266.1998475
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "ANTIC / cybersécurité CM",
+  "title": "Côté d’Ivoire : Guelpétchin Ouattara, la sentinelle étoilée du cyberespace décoré dans l'Ordre du Mérite des Postes et Télécoms - Digital Business Africa",
+  "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMF9YWFhnZXI4cUhlZndJaVJmR3huTVQ1anFvNmczRlI3dTNTZXo0SFhzR2JjMXY4dkl3NE9iZ0NiVS1saWU4MEpxejZoSzVGbFVYUDJWSzEzanZOVTlybG5oa1B4Qm1lXzVJd01xOGRzT0RuUndURDVabTN1Tm42U0pqa3h0Zk1sbVdGZGdqMExjNUZIUWRWbWtzazJHUFJwaGp2Z3Q2QVJQNWNZVWNpODBBNlFEWU9lM0ZSTGRjaFU5OXZvNXNmRGtGdFNHT01TMHhIUjJGbkZrbkpUejlPb3RTR0taNjFrUUFmSmNIWQ?oc=5",
+  "t": 1798570266.1998475
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Paris sportifs - « Je n’encourage pas » : Francis Ngannou répond aux critiques sur son rôle d’ambassadeur et plaide pour l’éducation financière - Digital Business Africa",
+  "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZWJzQlhmZ1VnSHBudTlmZWYwV3pyYUVzRkMyUjAtUTF4UW82QkloZm9pMXJ0M24xd0J2SGh3S0J1czZ1RkE4YWFkWm9RZ0k1YXM1RWxGR2RwdXNrNlRjc3hwT19jV01fSmYzRXdGNzVzQ0NUdzlueGNLeXNGdTVIWElSaXRSSTQ4QzBjblJSN2Y1UzVTUWhGMVB1amt6QjA5ejlJMm8weUItYl9BRzV5UHhJYkNhZ2trS0oza0pwd1RKa2xkMHNuaDFxSUUyT3hacW9PbmYwbXhlem5Oa2NWR21LWjdackxaeTMxQkZSeXkwRXI3VnpPZlVTMk4?oc=5",
+  "t": 1798570266.1998475
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Côté d’Ivoire : Guelpétchin Ouattara, la sentinelle étoilée du cyberespace décoré dans l'Ordre du Mérite des Postes et Télécoms - Digital Business Africa",
+  "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMF9YWFhnZXI4cUhlZndJaVJmR3huTVQ1anFvNmczRlI3dTNTZXo0SFhzR2JjMXY4dkl3NE9iZ0NiVS1saWU4MEpxejZoSzVGbFVYUDJWSzEzanZOVTlybG5oa1B4Qm1lXzVJd01xOGRzT0RuUndURDVabTN1Tm42U0pqa3h0Zk1sbVdGZGdqMExjNUZIUWRWbWtzazJHUFJwaGp2Z3Q2QVJQNWNZVWNpODBBNlFEWU9lM0ZSTGRjaFU5OXZvNXNmRGtGdFNHT01TMHhIUjJGbkZrbkpUejlPb3RTR0taNjFrUUFmSmNIWQ?oc=5",
+  "t": 1798570266.1998475
+ }
+]
