@@ -271,5 +271,103 @@
   "title": "Why is everyone making the same game?",
   "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
   "t": 1798607041.4238582
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "CERT-FR avis",
+  "title": "Multiples vulnérabilités dans les produits Cisco (17 décembre 2026)",
+  "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1742/",
+  "t": 1798634630.1611762
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+  "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+  "t": 1798634630.1611762
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+  "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+  "t": 1798634630.1611762
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+  "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+  "t": 1798634630.1611762
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+  "link": "https://news.ycombinator.com/item?id=51090202",
+  "t": 1798634630.1611762
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "The next wave of software innovation will come from removing layers",
+  "link": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+  "t": 1798634630.1611762
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+  "link": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+  "t": 1798634630.1611762
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Happy 17th Birthday to Krebsonsecurity.com",
+  "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+  "t": 1798634630.1611762
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+  "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+  "t": 1798634630.1611762
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Des entreprises européennes misent sur Mistral pour réduire leur dépendance à l'IA américaine",
+  "link": "https://www.lemondeinformatique.fr/it-direction/des-entreprises-europeennes-misent-sur-mistral-pour-reduire-leur-dependance-a-l-ia-americaine",
+  "t": 1798634630.1611762
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Qui finance le deuxième déploiement d’un logiciel ?",
+  "link": "https://www.lemondeinformatique.fr/it-direction/qui-finance-le-deuxieme-deploiement-d-un-logiciel",
+  "t": 1798634630.1611762
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "AWS prive les entreprises de remises sur les réservations de GPU Rubin",
+  "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/aws-prive-les-entreprises-de-remises-sur-les-reservations-de-gpu-rubin",
+  "t": 1798634630.1611762
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Cybersécurité : Sébastien Lecornu revoit les priorités informatiques de l'État",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-sebastien-lecornu-revoit-les-priorites-informatiques-de-l-etat",
+  "t": 1798634630.1611762
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Cosumaf : l’agrément des prestataires crypto en consultation - Socialnetlink",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOWJKdkgwRUxwdWxGNUs2YktabkMtSUtWWF9YemFHTU9hOTRQUDc4bGJiQjJ2UFN0Y3hBYVM0a2xfWUJ2VjVScFExZi1xS243d0Q4ZU1qSER5U0dlWDYtYzhiWXNiZ2FmX1JvQlQ0YkF4R19TNEctbU1hSHdWSVF1VHYwWHNDTHFyaDZOX2xaMEw?oc=5",
+  "t": 1798634630.1611762
  }
 ]
