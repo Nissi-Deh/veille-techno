@@ -243,5 +243,33 @@
   "title": "A 26-year-old glibc bug that gives you root without a password",
   "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
   "t": 1798588653.4101424
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+  "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+  "t": 1798607041.4238582
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+  "link": "https://github.com/constantterm/gln",
+  "t": 1798607041.4238582
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Ask HN: Best short but information dense books?",
+  "link": "https://news.ycombinator.com/item?id=51109767",
+  "t": 1798607041.4238582
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Why is everyone making the same game?",
+  "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+  "t": 1798607041.4238582
  }
 ]
