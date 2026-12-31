@@ -215,5 +215,68 @@
   "title": "SpaceX used Anthropic AI to train Grok",
   "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
   "t": 1798678104.7687364
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+  "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+  "t": 1798702102.043901
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+  "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+  "t": 1798702102.043901
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+  "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+  "t": 1798702102.043901
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Vegetables are now half as nutritious than 60 years ago?",
+  "link": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+  "t": 1798702102.043901
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Down the USB-C rabbit hole",
+  "link": "https://chuck.is/usb-c/",
+  "t": 1798702102.043901
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+  "link": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+  "t": 1798702102.043901
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "RSS is the modern web at a more sensible pace",
+  "link": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+  "t": 1798702102.043901
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Cryptographic Algorithm Transitions",
+  "link": "https://csrc.nist.gov/projects/crypto-transitions",
+  "t": 1798702102.043901
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+  "link": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+  "t": 1798702102.043901
  }
 ]
