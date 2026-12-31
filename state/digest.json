@@ -1,1 +1,149 @@
-[]
+[
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+  "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+  "t": 1798731418.5737503
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+  "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+  "t": 1798731418.5737503
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+  "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+  "t": 1798731418.5737503
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+  "link": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+  "t": 1798731418.5737503
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Claude Sift Beacon Evidence",
+  "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+  "t": 1798731418.5737503
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+  "link": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+  "t": 1798731418.5737503
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Tell HN: Happy New Year",
+  "link": "https://news.ycombinator.com/item?id=51130763",
+  "t": 1798731418.5737503
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Après le piratage de Gemini, Reuters révèle des tentatives d'intrusion chez Anthropic",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/apres-le-piratage-de-gemini-reuters-revele-des-tentatives-d-intrusion-chez-anthropic",
+  "t": 1798731418.5737503
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Linux : une faille de glibc permet à un utilisateur local d'obtenir les privilèges root",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/linux-une-faille-de-glibc-permet-a-un-utilisateur-local-d-obtenir-les-privileges-root",
+  "t": 1798731418.5737503
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "IA en 2027 : le patron de Microsoft AI prédit une automatisation massive et redoute une perte de contrôle",
+  "link": "https://www.lemondeinformatique.fr/it-direction/ia-en-2027-le-patron-de-microsoft-ai-predit-une-automatisation-massive-et-redoute-une-perte-de-controle",
+  "t": 1798731418.5737503
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "IA générative : les nouveaux modèles perdent rapidement du terrain face à leurs successeurs",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/ia-generative-les-nouveaux-modeles-perdent-rapidement-du-terrain-face-a-leurs-successeurs",
+  "t": 1798731418.5737503
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "SpaceX aurait utilisé Claude pour entraîner Grok",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/spacex-aurait-utilise-claude-pour-entrainer-grok",
+  "t": 1798731418.5737503
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Cryptographie post-quantique : Thales anticipe trois à quatre ans de renouvellement des HSM",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-thales-anticipe-trois-a-quatre-ans-de-renouvellement-des-hsm",
+  "t": 1798731418.5737503
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Cryptographie post-quantique : la NSA liste les algorithmes à remplacer en priorité",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-liste-les-algorithmes-a-remplacer-en-priorite",
+  "t": 1798731418.5737503
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Faille de sécurité sur 239 modèles de PC portables Asus : le constructeur revoit ses consignes",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/faille-de-securite-sur-239-modeles-de-pc-portables-asus-le-constructeur-revoit-ses-consignes",
+  "t": 1798731418.5737503
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "Sur Android, Gemini pourrait poursuivre les conversations hors ligne avec Gemma 4",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/sur-android-gemini-pourrait-poursuivre-les-conversations-hors-ligne-avec-gemma-4",
+  "t": 1798731418.5737503
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "WhatsApp bloquera dès janvier 2027 l'accès à sa messagerie sur les iPhone vulnérables",
+  "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/whatsapp-bloquera-des-janvier-2027-l-acces-a-sa-messagerie-sur-les-iphone-vulnerables",
+  "t": 1798731418.5737503
+ },
+ {
+  "cat": "IT général",
+  "src": "Le Monde Informatique",
+  "title": "IA vocale : 2027, l'année du passage à l'échelle dans les entreprises",
+  "link": "https://www.lemondeinformatique.fr/donnees-ia/ia-vocale-2027-l-annee-du-passage-a-l-echelle-dans-les-entreprises",
+  "t": 1798731418.5737503
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "ANTIC / cybersécurité CM",
+  "title": "« En 2027, il faut davantage de résultats mesurables » - Cameroon-Tribune",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdTU3UzZLWG5TSzN2OEJmQW9XanJjR0kzc0ZBUjBINWFUN2MySTRVbGtrcm01M2tic1BLVkRoWEZKSVJJMUNMYjF0eUNIOExkZEFBdC1ISFMzYUlqYWFFSEp2WHdDUTl4ZlFidE5ZNzMyUFFxY3Q0MU9TanBaVnd1WnlnMWlqNUI2RFlSU0pkSzhjc3U2eDZTVmM2N3N1UQ?oc=5",
+  "t": 1798731418.5737503
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "« En 2027, il faut davantage de résultats mesurables » - Cameroon-Tribune",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdTU3UzZLWG5TSzN2OEJmQW9XanJjR0kzc0ZBUjBINWFUN2MySTRVbGtrcm01M2tic1BLVkRoWEZKSVJJMUNMYjF0eUNIOExkZEFBdC1ISFMzYUlqYWFFSEp2WHdDUTl4ZlFidE5ZNzMyUFFxY3Q0MU9TanBaVnd1WnlnMWlqNUI2RFlSU0pkSzhjc3U2eDZTVmM2N3N1UQ?oc=5",
+  "t": 1798731418.5737503
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Le Tchad lance une liaison en fibre optique de 1 028 km vers la Libye - Socialnetlink",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbUNuRmJ0Q1VIMDRmYjkyNzFwWE5ZOENIQ2RMNGhyZUVSUVVMVXZqcWJJY2Fra3VlOXBwQ1hxenhoNWlkSV96anBha0dxR1kzMUpudXVydW94VG9WLS1SUDEtck41Y2xZdXFBemt0Q3k2RkRXVDNuOXRCay14anR4dkNJNmk5Q2NBdW45UGNuVVZHNjAwc0czUkpha2Q4Y1NHMzEzUDJLMndrclFlQmhVeA?oc=5",
+  "t": 1798731418.5737503
+ }
+]
