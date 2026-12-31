@@ -145,5 +145,26 @@
   "title": "Le Tchad lance une liaison en fibre optique de 1 028 km vers la Libye - Socialnetlink",
   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbUNuRmJ0Q1VIMDRmYjkyNzFwWE5ZOENIQ2RMNGhyZUVSUVVMVXZqcWJJY2Fra3VlOXBwQ1hxenhoNWlkSV96anBha0dxR1kzMUpudXVydW94VG9WLS1SUDEtck41Y2xZdXFBemt0Q3k2RkRXVDNuOXRCay14anR4dkNJNmk5Q2NBdW45UGNuVVZHNjAwc0czUkpha2Q4Y1NHMzEzUDJLMndrclFlQmhVeA?oc=5",
   "t": 1798731418.5737503
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+  "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+  "t": 1798752675.8654373
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+  "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+  "t": 1798752675.8654373
+ },
+ {
+  "cat": "IA",
+  "src": "Hugging Face",
+  "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+  "link": "https://huggingface.co/blog/agentic-resource-discovery",
+  "t": 1798752675.8654373
  }
 ]
