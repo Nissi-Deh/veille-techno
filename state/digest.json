@@ -201,5 +201,47 @@
   "title": "Grok 5",
   "link": "https://spacexsi.com/news/grok-5",
   "t": 1798769005.3863244
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+  "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+  "t": 1798796306.96973
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+  "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+  "t": 1798796306.96973
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+  "link": "https://thelastshelf.org/",
+  "t": 1798796306.96973
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Ask HN: Good alternatives to Claude?",
+  "link": "https://news.ycombinator.com/item?id=51139409",
+  "t": 1798796306.96973
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+  "link": "https://news.ycombinator.com/item?id=51139671",
+  "t": 1798796306.96973
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "Cameroun : 1 % de timbre sur les paiements en espèces - Socialnetlink",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV0xBbXJ4eTgxa0ZoME9ZR3E5b3JtY29TTHdCcExDay11YkZoLVJQT0k3UjRJWjdVUkhaMnFJZmtBVVdPRlB6a3dVZXpRdU1XVWRoRjhYRGg1Y2VZcFFYa2U0a21vOExxbnJ1ZHBLTFdKdlFQMl9ER25YamY5azlCdXlNQWtFZXBT?oc=5",
+  "t": 1798796306.96973
  }
 ]
