@@ -166,5 +166,40 @@
   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
   "link": "https://huggingface.co/blog/agentic-resource-discovery",
   "t": 1798752675.8654373
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Performance Prompts",
+  "link": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+  "t": 1798769005.3863244
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "ChatGPT Desktop uploads local code with training and analytics off",
+  "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+  "t": 1798769005.3863244
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Claude Sift Beacon Evidence",
+  "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+  "t": 1798769005.3863244
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "River-1-Base: 2.66T-parameter open-weight model",
+  "link": "https://river.ai/river-1-base",
+  "t": 1798769005.3863244
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Grok 5",
+  "link": "https://spacexsi.com/news/grok-5",
+  "t": 1798769005.3863244
  }
 ]
