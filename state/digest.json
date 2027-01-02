@@ -1,1 +1,65 @@
-[]
+[
+ {
+  "cat": "Cybersécurité",
+  "src": "BleepingComputer",
+  "title": "Roblox warns of malicious games that can hack players' Windows PCs",
+  "link": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
+  "t": 1798908611.691301
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+  "link": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+  "t": 1798908611.691301
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+  "link": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+  "t": 1798908611.691301
+ },
+ {
+  "cat": "Cybersécurité",
+  "src": "The Hacker News",
+  "title": "Foxit Breach May Have Exposed Identity Provider Credentials for Up to 5,000 Organizations",
+  "link": "https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html",
+  "t": 1798908611.691301
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Vim flaw allows Linux, macOS command execution when opening files",
+  "link": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+  "t": 1798908611.691301
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+  "link": "https://spacexsi.com/legal/terms-of-service",
+  "t": 1798908611.691301
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "2026 in LLMs: The year of tools in a loop",
+  "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+  "t": 1798908611.691301
+ },
+ {
+  "cat": "IT général",
+  "src": "Hacker News (top)",
+  "title": "Blood language: More sweat and tears than proper benchmarking",
+  "link": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+  "t": 1798908611.691301
+ },
+ {
+  "cat": "Cameroun / Afrique",
+  "src": "Numérique Afrique",
+  "title": "MTN lance une OPA cash sur IHS : 2,2 milliards $ pour reprendre le contrôle de ses tours, avec des enjeux directs pour le Cameroun - Cameroun24",
+  "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcXo0b0gzbTZpNzN0NFdVbE13SVNuVV9HdEMtV2tnc2lrTE1WZGdNY3lnSm1VeVNRdU9MSjVpTWJXVlRsY0dIVFFfem5mRUs1Z2sxSkYwYjItT3FGZUVwSFhscU51b3dvTjR6V3F2WkRiSjc2ZXVTdm80WE1rakxLYVpqWHpZdk5wMnp4YkxEOHMtdVZtbDl0VkhIcktFRTVIYzhNMDRuZkNKU2xyZkJncEt1WXpBZlV2RmNHZ1VuMHk4RDBOZ1VjaHdtWTN4YVlPbUJzUmFPeWdUMXg3WlFQMTdPSzNsbVcyeS1scXluSVJfZGsxVGl4Y0dQTQ?oc=5",
+  "t": 1798908611.691301
+ }
+]
